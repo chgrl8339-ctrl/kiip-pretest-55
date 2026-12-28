@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="mn" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>KIIP урьдчилсан үнэлгээ · 55 даалгавар</title>
+<meta name="description" content="KIIP урьдчилсан үнэлгээний албан ёсны жишээ 55 даалгавар. Солонгос · Монгол хэлээр: сонголт 48, бичих 2, аман 5 — хариу, тайлбар, оноо ба шатын тооцоо.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KIIP урьдчилсан үнэлгээ · 55 даалгавар">
+<meta property="og:description" content="Албан ёсны жишээ 55 даалгаврыг Солонгос · Монгол хэлээр хийж, хариу, тайлбар, оноо ба шатаа шалгаарай.">
+<meta property="og:locale" content="mn_MN">
+<style>
+:root{
+  --ground:#F4F6FA;
+  --card:#FFFFFF;
+  --fill:#EDF1F6;
+  --fill-2:#E3E9F1;
+  --text:#101B2B;
+  --sub:#2F4157;
+  --quiet:#56677D;
+  --faint:#8795A8;
+  --key:#1B3554;
+  --on-key:#FFFFFF;
+  --accent:#0F766E;
+  --ok:#0B5F59;
+  --ok-soft:#E2F1EE;
+  --bad:#B42318;
+  --bad-soft:#FBEAE8;
+  --amber:#9A4708;
+  --amber-soft:#FBEEDB;
+  --navy-soft:#E5EDF7;
+  --shadow:0 8px 28px rgb(15 25 40 / .16);
+  --serif: Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ground:#0C121C;
+    --card:#151F2E;
+    --fill:rgb(255 255 255 / .07);
+    --fill-2:rgb(255 255 255 / .12);
+    --text:#F1F5FA;
+    --sub:#CBD5E3;
+    --quiet:#A8B5C7;
+    --faint:#7B899C;
+    --key:#EDF3FB;
+    --on-key:#122034;
+    --accent:#63D6C6;
+    --ok:#7FE0D0;
+    --ok-soft:rgb(15 118 110 / .26);
+    --bad:#FF9F97;
+    --bad-soft:rgb(180 35 24 / .28);
+    --amber:#F2B45C;
+    --amber-soft:rgb(180 83 9 / .28);
+    --navy-soft:rgb(127 178 232 / .18);
+    --shadow:0 8px 28px rgb(0 0 0 / .45);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ground);color:var(--text);
+  font-family:var(--serif);font-size:16px;line-height:1.5;
+  font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;
+}
+button{font:inherit;color:inherit}
+u{text-decoration-thickness:2px;text-underline-offset:3px}
+img{max-width:100%}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+
+/* ---------- top ---------- */
+.top{padding:24px 0 6px}
+.top h1{margin:0;font-size:23px;line-height:1.28;font-weight:800;letter-spacing:-.02em;color:var(--key);text-wrap:balance}
+.top p{margin:6px 0 0;color:var(--quiet);font-size:14px}
+
+/* ---------- tabs ---------- */
+.tabs-wrap{position:sticky;top:0;z-index:30;background:var(--ground);padding:6px 0 8px}
+.tabs{max-width:780px;margin:0 auto;padding:0 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:0 0 auto;min-height:44px;padding:0 15px;border:0;border-radius:999px;
+  background:var(--fill);color:var(--text);font-size:14.5px;font-weight:600;white-space:nowrap;cursor:pointer;
+  transition:transform .12s ease-out,background .15s ease-out,color .15s ease-out;
+}
+.tab:active{transform:scale(.97)}
+.tab .cnt{opacity:.7;margin-left:3px;font-weight:600}
+.tab.on{background:var(--key);color:var(--on-key)}
+
+/* ---------- main ---------- */
+main.wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+section[hidden]{display:none}
+.sechead{padding:16px 2px 0}
+.sechead h2{margin:0;font-size:20px;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+.sechead p{margin:6px 0 0;font-size:13.5px;color:var(--quiet);line-height:1.55}
+
+/* ---------- question card ---------- */
+.q{background:var(--card);border-radius:20px;padding:18px 16px 16px;margin-top:12px}
+.qhead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.qnum{font-size:15px;font-weight:800;color:var(--key)}
+.qtag{font-size:12.5px;color:var(--quiet);font-weight:500}
+.qstate{margin-left:auto;font-size:13px;font-weight:700}
+.qstate.ok{color:var(--ok)}
+.qstate.bad{color:var(--bad)}
+
+.instr{margin:0 0 10px}
+.instr .ko{display:block;font-size:15px;font-weight:600;color:var(--sub);line-height:1.5}
+.instr .mn{display:block;font-size:14px;color:var(--quiet);line-height:1.5;margin-top:2px}
+
+.ex{background:var(--fill);border-radius:12px;padding:12px 14px;margin:0 0 12px}
+.ex-l{font-size:12.5px;font-weight:700;color:var(--quiet);margin-bottom:6px}
+.eximg{display:block;width:110px;border-radius:10px;margin:2px 0 8px}
+.ex-ko{font-size:14.5px;font-weight:600;color:var(--text);line-height:1.55}
+.ex-mn{font-size:13.5px;color:var(--sub);line-height:1.5;margin-top:2px}
+.ex-opts{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin-top:8px}
+.exo{font-size:13.5px;color:var(--sub);line-height:1.45}
+.exo em{font-style:normal;color:var(--quiet);font-size:12.5px;margin-left:2px}
+.exo.ok{color:var(--ok);font-weight:700}
+.exo.ok em{color:var(--ok);font-weight:600}
+
+.ps{background:var(--fill);border-radius:12px;padding:14px;margin:0 0 12px}
+.ps-l{font-size:12.5px;font-weight:700;color:var(--quiet);margin-bottom:4px}
+.ps .ko{font-size:15.5px;line-height:1.62;color:var(--text);font-weight:500}
+.ps .mn{font-size:14.5px;line-height:1.6;color:var(--sub);margin-top:8px}
+.ps-lines .ln{padding:2px 0}
+.ps-lines .ln.ko{font-size:15.5px;line-height:1.6;font-weight:600;color:var(--text)}
+.ps-lines .mnlines{margin-top:6px}
+.ps-lines .mnlines .ln{font-size:14.5px;line-height:1.58;color:var(--sub)}
+
+.qko{font-size:18.5px;line-height:1.5;font-weight:700;letter-spacing:-.01em;color:var(--text)}
+.qmn{font-size:15.5px;line-height:1.55;color:var(--sub);margin-top:6px}
+.qimg{display:block;width:min(220px,72%);height:auto;border-radius:12px;margin:14px auto 2px;background:var(--fill)}
+
+.opts{display:grid;gap:8px;margin-top:14px}
+.opt{
+  display:flex;align-items:flex-start;gap:10px;width:100%;min-height:48px;padding:11px 12px;
+  border:0;border-radius:12px;background:var(--fill);color:var(--text);text-align:left;cursor:pointer;
+  transition:transform .12s ease-out,background .15s ease-out;
+}
+.opt:active{transform:scale(.98)}
+.opt:disabled{cursor:default;transform:none}
+.opt .n{flex:0 0 18px;font-weight:800;font-size:15px;line-height:1.45;color:var(--key)}
+.opt .tx{flex:1;min-width:0}
+.opt .ko{display:block;font-size:16px;line-height:1.45;font-weight:600}
+.opt .mn{display:block;font-size:13.5px;line-height:1.4;color:var(--quiet);margin-top:1px}
+.opt .tag{flex:0 0 auto;align-self:center;font-size:12.5px;font-weight:700}
+.opt.correct{background:var(--ok-soft)}
+.opt.correct .n,.opt.correct .tag{color:var(--ok)}
+.opt.correct .mn{color:var(--ok)}
+.opt.wrong{background:var(--bad-soft)}
+.opt.wrong .n,.opt.wrong .tag,.opt.wrong .mn{color:var(--bad)}
+
+.res{margin-top:12px;animation:rise .18s ease-out}
+.res-top{font-size:15px;font-weight:700;line-height:1.5}
+.res.ok .res-top{color:var(--ok)}
+.res.bad .res-top{color:var(--bad)}
+.res-top .ans{color:var(--text);font-weight:600}
+.exp{background:var(--fill);border-radius:12px;padding:12px 14px;margin-top:8px}
+.exp-l{font-size:12.5px;font-weight:700;color:var(--quiet);margin-bottom:2px}
+.exp p{margin:0;font-size:15px;line-height:1.56;color:var(--text)}
+
+/* ---------- short answer ---------- */
+.sa-input{
+  display:block;width:100%;min-height:52px;margin-top:12px;padding:12px 14px;
+  border:0;border-radius:12px;background:var(--fill);color:var(--text);
+  font:inherit;font-size:17px;font-weight:500;
+  transition:box-shadow .15s ease-out,background .15s ease-out;
+}
+.sa-input::placeholder{color:var(--faint)}
+.sa-input:focus{outline:none;box-shadow:0 0 0 2px var(--key);background:var(--card)}
+.sa-input:disabled{opacity:.72}
+.btn-key{
+  display:block;width:100%;min-height:48px;margin-top:10px;padding:0 16px;border:0;border-radius:12px;
+  background:var(--key);color:var(--on-key);font-size:15.5px;font-weight:700;cursor:pointer;
+  transition:transform .12s ease-out;
+}
+.btn-key:active{transform:scale(.98)}
+.btn-key.alt{background:var(--fill);color:var(--text)}
+.sa-typed{font-size:14px;color:var(--quiet);margin-top:8px}
+.sa-typed b{color:var(--text);font-weight:600}
+.model{margin-top:12px;background:var(--ok-soft);border-radius:12px;padding:12px 14px;animation:rise .18s ease-out}
+.model-l{font-size:12.5px;font-weight:700;color:var(--ok);margin-bottom:2px}
+.model .ko{font-size:18px;font-weight:700;line-height:1.45;color:var(--text)}
+.model .mn{font-size:14.5px;color:var(--sub);margin-top:4px}
+.self-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.self-row .lbl{font-size:13.5px;color:var(--quiet);font-weight:600;margin-right:2px}
+.chip{
+  min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--fill);color:var(--text);
+  font-size:14px;font-weight:600;cursor:pointer;transition:transform .12s ease-out,background .15s ease-out,color .15s ease-out;
+}
+.chip:active{transform:scale(.97)}
+.chip.on-ok{background:var(--ok-soft);color:var(--ok)}
+.chip.on-bad{background:var(--bad-soft);color:var(--bad)}
+
+/* ---------- oral ---------- */
+.notice{background:var(--amber-soft);border-radius:16px;padding:14px 16px;margin-top:12px;color:var(--amber);font-size:14.5px;line-height:1.55;font-weight:600}
+.notice b{font-weight:800}
+.oral-a{margin-top:12px;animation:rise .18s ease-out}
+.tip{background:var(--fill);border-radius:12px;padding:12px 14px;margin-top:8px}
+.tip-l{font-size:12.5px;font-weight:700;color:var(--quiet);margin-bottom:2px}
+.tip p{margin:0;font-size:14.5px;line-height:1.55;color:var(--text)}
+.tip p+p{margin-top:4px;color:var(--sub);font-size:14px}
+.score-row{display:flex;align-items:center;gap:8px;margin-top:12px}
+.score-row .lbl{font-size:13.5px;color:var(--quiet);font-weight:600;flex:0 0 auto}
+.score-chips{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;flex:1;min-width:0}
+.schip{
+  min-height:44px;border:0;border-radius:10px;background:var(--fill);color:var(--text);
+  font-size:15px;font-weight:700;cursor:pointer;transition:transform .12s ease-out,background .15s ease-out,color .15s ease-out;
+}
+.schip:active{transform:scale(.97)}
+.schip.on{background:var(--key);color:var(--on-key)}
+.help-list{display:grid;gap:6px;margin-top:10px}
+.help-item{background:var(--fill);border-radius:12px;padding:10px 12px}
+.help-item .ko{font-size:16px;font-weight:700;line-height:1.45}
+.help-item .mn{font-size:14px;color:var(--sub);line-height:1.45;margin-top:2px}
+.help-item .pr{font-size:12.5px;color:var(--quiet);line-height:1.4;margin-top:2px}
+
+/* ---------- score bar ---------- */
+.bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;pointer-events:none;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(to top,var(--ground) 62%,transparent);
+}
+.bar-in{
+  pointer-events:auto;display:flex;align-items:center;gap:12px;width:100%;max-width:540px;margin:0 auto;
+  min-height:60px;padding:9px 14px;border:0;border-radius:18px;background:var(--key);color:var(--on-key);
+  text-align:left;cursor:pointer;box-shadow:var(--shadow);transition:transform .12s ease-out;
+}
+.bar-in:active{transform:scale(.98)}
+.bar-total{display:flex;align-items:baseline;gap:3px;flex:0 0 auto}
+.bar-total b{font-size:23px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.bar-total span{font-size:12.5px;opacity:.72}
+.bar-mid{flex:1;min-width:0;display:flex;flex-direction:column;font-size:12px;line-height:1.35;opacity:.82}
+.bar-stage{flex:0 0 auto;background:rgb(255 255 255 / .16);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:700;white-space:nowrap}
+@media (prefers-color-scheme: dark){
+  .bar-stage{background:rgb(0 0 0 / .12)}
+}
+
+/* ---------- sheet ---------- */
+.sheet-bg{position:fixed;inset:0;z-index:60;background:rgb(8 14 24 / .5);display:flex;align-items:flex-end;justify-content:center}
+.sheet{
+  width:100%;max-width:560px;max-height:88vh;overflow-y:auto;background:var(--card);
+  border-radius:24px 24px 0 0;padding:18px 18px calc(20px + env(safe-area-inset-bottom));
+  animation:up .2s ease-out;
+}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sheet-head h2{margin:0;font-size:19px;font-weight:800}
+.sheet-close{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--fill);color:var(--text);font-size:14px;font-weight:600;cursor:pointer}
+.sheet-total{display:flex;align-items:baseline;gap:8px;margin-top:12px}
+.sheet-total b{font-size:38px;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.sheet-total span{font-size:15px;color:var(--quiet)}
+.sheet-pill{margin-left:auto;background:var(--navy-soft);color:var(--key);border-radius:999px;padding:7px 12px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.sheet-pill.hi{background:var(--ok-soft);color:var(--ok)}
+.sheet-pill.warn{background:var(--amber-soft);color:var(--amber)}
+.meter{margin-top:12px}
+.meter-top{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600;color:var(--sub)}
+.meter-top b{color:var(--text)}
+.track{height:8px;border-radius:999px;background:var(--fill);margin-top:5px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:999px;background:var(--accent);transition:width .25s ease-out}
+.meter.o .track i{background:var(--key)}
+.sheet-detail{margin-top:10px;font-size:13px;color:var(--quiet);line-height:1.5}
+.stage-table{margin-top:14px}
+.st-row{display:grid;grid-template-columns:52px 74px 1fr;gap:8px;align-items:baseline;padding:7px 8px;border-radius:10px;font-size:13.5px;color:var(--sub)}
+.st-row .st-n{font-weight:700;color:var(--text)}
+.st-row .st-r{font-weight:600;color:var(--quiet)}
+.st-row.cur{background:var(--navy-soft)}
+.st-row.cur .st-n,.st-row.cur .st-r{color:var(--key);font-weight:800}
+.sheet-note{border-radius:12px;padding:11px 13px;font-size:13.5px;line-height:1.5;margin-top:8px}
+.sheet-note.ok{background:var(--ok-soft);color:var(--ok);font-weight:600}
+.sheet-note.warn{background:var(--amber-soft);color:var(--amber);font-weight:600}
+.btn-reset{display:block;width:100%;min-height:48px;margin-top:16px;border:0;border-radius:12px;background:var(--fill);color:var(--bad);font-size:15px;font-weight:700;cursor:pointer}
+.confirm{display:flex;gap:8px;margin-top:16px}
+.confirm button{flex:1;min-height:48px;border:0;border-radius:12px;font-size:14.5px;font-weight:700;cursor:pointer}
+.confirm .yes{background:var(--bad);color:#fff}
+.confirm .no{background:var(--fill);color:var(--text)}
+
+/* ---------- guide ---------- */
+.steps{display:flex;gap:6px;margin-top:14px}
+.step-n{flex:1;min-width:44px;min-height:44px;border:0;border-radius:12px;background:var(--fill);color:var(--text);font-size:15px;font-weight:700;cursor:pointer;transition:transform .12s ease-out,background .15s ease-out,color .15s ease-out}
+.step-n:active{transform:scale(.97)}
+.step-n.on{background:var(--key);color:var(--on-key)}
+.gcard{background:var(--card);border-radius:20px;padding:18px 16px 16px;margin-top:10px}
+.gcard h3{margin:0;font-size:19px;font-weight:800;letter-spacing:-.015em;line-height:1.35;text-wrap:balance}
+.gcard .body{margin:8px 0 0;font-size:15px;line-height:1.62;color:var(--sub)}
+.mnav{display:flex;gap:8px;margin-top:14px}
+.mnav button{flex:1;min-height:48px;border:0;border-radius:12px;font-size:15px;font-weight:700;cursor:pointer;transition:transform .12s ease-out}
+.mnav button:active{transform:scale(.98)}
+.mnav .back{background:var(--fill);color:var(--text)}
+.mnav .next{background:var(--key);color:var(--on-key)}
+.mnav button:disabled{opacity:.38;cursor:default}
+.mock{background:#E6ECF4;border-radius:14px;margin-top:14px;overflow:hidden;color:#16202E;font-size:14px;line-height:1.45}
+.mock-bar{display:flex;align-items:center;gap:8px;background:#1B3554;color:#fff;padding:8px 12px;font-size:12px;font-weight:600}
+.mock-bar .dot{width:8px;height:8px;border-radius:50%;background:#63D6C6;flex:0 0 auto}
+.mock-bar .sp{margin-left:auto;opacity:.75;font-weight:500}
+.mock-body{padding:12px}
+.mq{font-size:15px;font-weight:700;line-height:1.45}
+.mq-sub{font-size:12.5px;color:#56677D;margin-top:2px;line-height:1.4}
+.mopts{display:grid;gap:6px;margin-top:10px}
+.mopt{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 10px;border:0;border-radius:10px;background:#F7F9FC;color:#16202E;text-align:left;font-size:13.5px;font-weight:600;cursor:pointer}
+div.mopt{cursor:default}
+.mopt .n{font-weight:800;color:#1B3554;flex:0 0 auto}
+.mopt .t{flex:1;min-width:0}
+.mopt .t em{display:block;font-style:normal;font-size:12px;color:#56677D;font-weight:500}
+.mopt.sel{background:#1B3554;color:#fff}
+.mopt.sel .n,.mopt.sel .t em{color:#fff;opacity:.95}
+.mnote{font-size:12.5px;color:#56677D;margin-top:9px;line-height:1.45}
+.mpass b{display:block;font-size:13.5px;margin-bottom:4px}
+.mpass div{font-size:13px;line-height:1.55}
+.mcheck{font-size:13.5px;font-weight:700;margin-top:7px}
+.mcheck.ok{color:#0B5F59}
+.mcheck.no{color:#B42318}
+.mgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:10px}
+.gc{height:34px;border-radius:8px;background:#F7F9FC;color:#56677D;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700}
+.gc.done{background:#1B3554;color:#fff}
+.gc.flag{background:#FBEEDB;color:#9A4708}
+.gc.miss{background:#FBEAE8;color:#B42318}
+.gc.cur{box-shadow:0 0 0 2px #1B3554}
+.mrow{display:flex;gap:8px;margin-top:10px;align-items:center}
+.mbtn{min-height:44px;padding:0 14px;border:0;border-radius:10px;background:#1B3554;color:#fff;font-size:13.5px;font-weight:700;cursor:pointer}
+.mbtn.alt{background:#fff;color:#16202E}
+.mbtn.warn{background:#FBEEDB;color:#9A4708}
+.mbtn:disabled{opacity:.45}
+.mtext{display:block;width:100%;min-height:66px;margin-top:10px;padding:10px 12px;border:0;border-radius:10px;background:#fff;color:#16202E;font:inherit;font-size:15px;resize:vertical}
+.mtext:focus{outline:none;box-shadow:0 0 0 2px #1B3554}
+.mtag{display:inline-block;background:#fff;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700;color:#1B3554}
+.mtiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.mtile{background:#F7F9FC;border-radius:10px;padding:9px 10px}
+.mtile b{display:block;font-size:14px}
+.mtile span{font-size:12px;color:#56677D}
+.mquote{margin-top:10px;background:#fff;border-radius:10px;padding:10px 12px}
+.mquote .ko{font-size:14.5px;font-weight:700}
+.mquote .mn{font-size:12.5px;color:#56677D;margin-top:2px}
+.mdone{background:#E2F1EE;color:#0B5F59;border-radius:10px;padding:12px;font-weight:700;font-size:14px;margin-top:10px}
+.mpass{background:#fff;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.5}
+
+/* paper photos */
+.h3{margin:26px 2px 0;font-size:19px;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+.p{margin:6px 2px 0;font-size:13.5px;color:var(--quiet);line-height:1.55}
+.paper{background:var(--card);border-radius:20px;padding:12px;margin-top:12px}
+.paper button{display:block;width:100%;padding:0;border:0;border-radius:12px;background:var(--fill);overflow:hidden;cursor:pointer;transition:transform .12s ease-out}
+.paper button:active{transform:scale(.98)}
+.paper img{display:block;width:100%;height:auto}
+.paper .cap{font-size:13px;color:var(--quiet);margin-top:9px;line-height:1.5}
+.paper .cap b{color:var(--text);font-weight:600}
+
+.lb{position:fixed;inset:0;z-index:80;background:rgb(6 10 18 / .95);display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 12px calc(14px + env(safe-area-inset-bottom));animation:fade .15s ease-out}
+.lb-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#fff;font-size:14px;font-weight:600}
+.lb-close{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:rgb(255 255 255 / .16);color:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.lb-scroll{flex:1;min-height:0;overflow:auto;display:flex;align-items:flex-start;justify-content:center;margin-top:10px}
+.lb img{display:block;width:100%;max-width:820px;height:auto;border-radius:12px;background:#fff}
+.lb-cap{color:rgb(255 255 255 / .8);font-size:12.5px;text-align:center;margin-top:8px}
+
+/* score guide table (static) */
+.score-card{background:var(--card);border-radius:20px;padding:16px;margin-top:12px}
+.score-card .big{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.score-card .cell{background:var(--fill);border-radius:12px;padding:11px 12px}
+.score-card .cell b{display:block;font-size:20px;font-weight:800;letter-spacing:-.01em}
+.score-card .cell span{font-size:12.5px;color:var(--quiet);line-height:1.4;display:block;margin-top:2px}
+.score-card .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:6px 2px;color:var(--sub)}
+.score-card .row b{color:var(--text);font-weight:700}
+.score-card .row.cur{background:var(--navy-soft);border-radius:10px;padding:6px 10px;color:var(--key);font-weight:700}
+.score-card .row.cur b{color:var(--key)}
+
+/* cheat */
+.cheat-card{background:var(--card);border-radius:20px;padding:8px 16px;margin-top:12px}
+.cheat-item{padding:11px 0}
+.cheat-item .t{font-size:16px;font-weight:700;color:var(--key);line-height:1.45}
+.cheat-item .m{font-size:14px;color:var(--sub);line-height:1.5;margin-top:1px}
+.cheat-item .e{font-size:13.5px;color:var(--quiet);line-height:1.5;margin-top:2px}
+
+@keyframes rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important}
+}
+
+@media (min-width:700px){
+  .top{padding-top:34px}
+  .top h1{font-size:28px}
+  .q,.gcard{padding:22px 22px 20px}
+  .qko{font-size:20px}
+  .opt .ko{font-size:16.5px}
+}
+
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>KIIP урьдчилсан үнэлгээ — 55 даалгавар</h1>
+    <p>Хууль зүйн яамны албан ёсны жишээ · Солонгос · Монгол хэлээр</p>
+  </div>
+</header>
+
+<nav class="tabs-wrap" aria-label="Хэсэг сонгох">
+  <div class="tabs" id="tabs">
+    <button type="button" class="tab on" data-tab="all">Бүгд<span class="cnt">55</span></button>
+    <button type="button" class="tab" data-tab="mcq">Сонголт<span class="cnt">48</span></button>
+    <button type="button" class="tab" data-tab="short">Бичих<span class="cnt">2</span></button>
+    <button type="button" class="tab" data-tab="oral">Аман<span class="cnt">5</span></button>
+    <button type="button" class="tab" data-tab="guide">Заавар</button>
+    <button type="button" class="tab" data-tab="cheat">Дүрэм</button>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <section data-sec="mcq" id="sec-mcq" hidden>
+    <div class="sechead">
+      <h2>Сонголтын даалгавар · 48</h2>
+      <p>Хариултын аль нэгийг дармагц зөв эсэх болон тайлбар шууд харагдана. Даалгавар бүр 1.5 оноо. <br>Хэл зүй 32 · Унших 8 · Солонгос соёл 8</p>
+    </div>
+    <div id="mcqList"></div>
+  </section>
+
+  <section data-sec="short" id="sec-short" hidden>
+    <div class="sechead">
+      <h2>Бичих даалгавар · 2</h2>
+      <p>Хариултаа солонгос хэлээр бичээд «Хариу харах» товчийг дарна. Загвар хариутай харьцуулан өөрөө үнэлнэ. Даалгавар бүр 1.5 оноо.</p>
+    </div>
+    <div id="shortList"></div>
+  </section>
+
+  <section data-sec="oral" id="sec-oral" hidden>
+    <div class="sechead">
+      <h2>Аман шалгалт · 5</h2>
+      <p>Картыг онгойлгож хариу болон зөвлөгөөг хараад 0–5 оноогоор өөрөө үнэлнэ. 5 даалгавар нийт 25 оноо.</p>
+    </div>
+    <div id="oralList"></div>
+  </section>
+
+  <section data-sec="guide" id="sec-guide" hidden>
+    <div class="sechead">
+      <h2>Шалгалт хэрхэн явагддаг вэ?</h2>
+      <p>Бодит CBT дэлгэцийн жишээгээр 6 алхмыг дараалан үзнэ. Доор албан ёсны шалгалтын хуудасны зураг болон онооны хүснэгт байна.</p>
+    </div>
+
+    <div class="steps" id="steps" role="tablist" aria-label="Алхам">
+      <button type="button" class="step-n on" data-step="0" aria-label="1-р алхам">1</button>
+      <button type="button" class="step-n" data-step="1" aria-label="2-р алхам">2</button>
+      <button type="button" class="step-n" data-step="2" aria-label="3-р алхам">3</button>
+      <button type="button" class="step-n" data-step="3" aria-label="4-р алхам">4</button>
+      <button type="button" class="step-n" data-step="4" aria-label="5-р алхам">5</button>
+      <button type="button" class="step-n" data-step="5" aria-label="6-р алхам">6</button>
+    </div>
+
+    <div class="gcard" id="gcard">
+
+      <div class="gstep" data-step="0">
+        <h3>1. Иргэний үнэмлэхний эх хувь, бүртгэлийн хуудас</h3>
+        <p class="body">Шалгалт эхлэхээс 30 минутын өмнө үүдээ нээж, 10 минутын өмнө бүртгэл хаагдана. Гадаад иргэний үнэмлэх (외국인등록증), паспорт эсвэл солонгос жолооны үнэмлэхний <b>эх хувь</b>, гарын үсэг зурсан бүртгэлийн хуудас (접수증)-ыг заавал авчирна. Гар утасны зураг, хуулбар, хугацаа дууссан баримт тохирохгүй; гар утсыг танхимд орохын өмнө хураана. Бүртгэл хаагдсаны дараа оруулахгүй, төлбөр буцаахгүй.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>KIIP 사전평가 CBT<span class="sp">бүртгэлийн цонх</span></div>
+          <div class="mock-body">
+            <div class="mpass">
+              <b>접수증 · 응시표 (жишээ)</b>
+              <div>Шалгалтын төрөл — 사전평가 (CBT)</div>
+              <div>Шалгалтын танхим — CBT үнэлгээний төв</div>
+              <div>Нэр — ＿＿＿＿＿＿＿＿</div>
+              <div>Гарын үсэг — ＿＿＿＿＿＿</div>
+            </div>
+            <div class="mcheck ok">✓ иргэний үнэмлэхний эх хувь</div>
+            <div class="mcheck ok">✓ гарын үсэгтэй 접수증</div>
+            <div class="mcheck no">✕ гар утасны зураг, хуулбар</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gstep" data-step="1" hidden>
+        <h3>2. CBT-д нэвтэрч, сонголтын хариултаа дарж сонгоно</h3>
+        <p class="body">Компьютерийн дэлгэц дээр нэвтрэх дугаар (수험번호) болон төрсөн огноогоо бичээд нэвтэрнэ. Сонголтын даалгаврыг хулганаар дарж хариулна: 1–4-ийн аль нэгийг дармагц тэр хариулт сонгогдоно. «Дараах» товчоор дараагийн даалгаварт шилжинэ. Сонгосон хариултаа дахин дарж солих боломжтой.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>KIIP 사전평가 CBT<span class="sp">1 / 48</span></div>
+          <div class="mock-body">
+            <div class="mq">1. 여기는 어디입니까?</div>
+            <div class="mq-sub">Энэ газар хаана вэ?</div>
+            <div class="mopts" id="mockOpts">
+              <button type="button" class="mopt"><span class="n">1</span><span class="t">교실<em>анги</em></span></button>
+              <button type="button" class="mopt"><span class="n">2</span><span class="t">침실<em>унтлагын өрөө</em></span></button>
+              <button type="button" class="mopt"><span class="n">3</span><span class="t">사무실<em>оффис</em></span></button>
+              <button type="button" class="mopt"><span class="n">4</span><span class="t">화장실<em>бие засах газар</em></span></button>
+            </div>
+            <div class="mnote">Жишээ дэлгэц — аль нэг хариултыг дарж үзээрэй.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gstep" data-step="2" hidden>
+        <h3>3. Хүнд даалгаврыг тэмдэглээд, амарханаас эхэл</h3>
+        <p class="body">Мэдэхгүй юмуу удаан бодох даалгавраа «나중에 보기» (flag) товчоор тэмдэглээд дараагийнхад шилжинэ. Дугаарын самбараас тэмдэглэсэн, хариулсан, хариулаагүй даалгаврыг харж, амарханаас эхлэж, сүүлд нь тэмдэглэсэн даалгавартаа буцаж ирнэ. Нийт 60 минут, 50 даалгавар — нэг даалгаварт дунджаар 1 минут 12 секунд.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>KIIP 사전평가 CBT<span class="sp">3 / 48</span></div>
+          <div class="mock-body">
+            <div class="mq">3. 가방이 <u>무거워요</u>? — 아니요, 괜찮아요. ( ).</div>
+            <div class="mq-sub">Цүнх <u>хүнд</u> үү? — Үгүй ээ, зүгээр ээ. ( ).</div>
+            <div class="mopts">
+              <div class="mopt"><span class="n">1</span><span class="t">짧아요<em>богино</em></span></div>
+              <div class="mopt"><span class="n">2</span><span class="t">많아요<em>их</em></span></div>
+              <div class="mopt"><span class="n">3</span><span class="t">작아요<em>жижиг</em></span></div>
+              <div class="mopt"><span class="n">4</span><span class="t">가벼워요<em>хөнгөн</em></span></div>
+            </div>
+            <div class="mgrid" id="grid3">
+              <div class="gc done">1</div><div class="gc done">2</div><div class="gc cur" id="gc3">3</div><div class="gc">4</div><div class="gc">5</div><div class="gc">6</div>
+              <div class="gc">7</div><div class="gc">8</div><div class="gc">9</div><div class="gc">10</div><div class="gc">11</div><div class="gc">12</div>
+            </div>
+            <div class="mrow"><button type="button" class="mbtn warn" id="flagBtn">나중에 보기</button></div>
+            <div class="mnote">Товчийг дарж тэмдэглэл хэрхэн өөрчлөгдөхийг үзээрэй.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gstep" data-step="3" hidden>
+        <h3>4. Бичих 2 даалгавар — солонгосоор гараас бичнэ</h3>
+        <p class="body">Бичих даалгавар (주관식) 2-ыг солонгос хэлээр гараас бичнэ. Хайрцганд бичээд, зай (띄어쓰기) болон үсгийн алдаагаа шалгана. Солонгос хэлний гарын самбар (한글 키보드) сонгоно; гарын самбар солигдохгүй бол гараа өргөж шалгалтын ажилтанд хэлнэ.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>KIIP 사전평가 CBT<span class="sp">49 / 50 · бичих</span></div>
+          <div class="mock-body">
+            <div class="mq">49. 가: 아무리 ( ) 연락 한 번 드리세요.</div>
+            <div class="mq-sub">Хичнээн ( ) ч гэсэн нэг удаа холбогдоорой.</div>
+            <textarea class="mtext" id="mockText" rows="2" placeholder="Солонгосоор бичнэ үү…" aria-label="Бичих даалгаврын жишээ хайрцаг"></textarea>
+            <div class="mrow"><span class="mtag">한글 키보드</span><span class="mtag">1.5 оноо</span></div>
+            <div class="mnote">Жишээ дэлгэц — энд бичиж үзэж болно (хадгалахгүй).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gstep" data-step="4" hidden>
+        <h3>5. Илгээхээс өмнө хариулаагүй даалгавраа шалга</h3>
+        <p class="body">Бүх даалгавраа хийсний дараа дугаарын самбар дээр хариулаагүй даалгаврын дугаар улаанаар тодорно. «나중에 보기» гэж тэмдэглэсэн дугаар шар өнгөтэй байна. Эцсийн «제출» (илгээх) товчийг дарсны дараа хариултаа засах, буцах боломжгүй тул улаан дугааруудыг заавал нээж хариулна.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>KIIP 사전평가 CBT<span class="sp">50 / 50 · 제출</span></div>
+          <div class="mock-body" id="mock5a">
+            <div class="mgrid">
+              <div class="gc done">1</div><div class="gc done">2</div><div class="gc flag">3</div><div class="gc done">4</div><div class="gc done">5</div><div class="gc done">6</div>
+              <div class="gc miss">7</div><div class="gc done">8</div><div class="gc done">9</div><div class="gc done">10</div><div class="gc done">11</div><div class="gc miss">12</div>
+            </div>
+            <div class="mnote">Цэнхэр — хариулсан · Шар — «나중에 보기» (3) · Улаан — хариулаагүй (7, 12)</div>
+            <div class="mrow"><button type="button" class="mbtn" id="submitBtn">제출</button></div>
+          </div>
+          <div class="mock-body" id="mock5b" hidden>
+            <div class="mq">Хариулаагүй 2 даалгавар байна (7, 12). Илгээх үү?</div>
+            <div class="mq-sub">Илгээсний дараа хариултаа засах боломжгүй.</div>
+            <div class="mrow">
+              <button type="button" class="mbtn alt" id="cancelSubmit">Буцах</button>
+              <button type="button" class="mbtn" id="doSubmit">Илгээх</button>
+            </div>
+          </div>
+          <div class="mock-body" id="mock5c" hidden>
+            <div class="mdone">✓ Илгээгдлээ (жишээ). Жинхэнэ шалгалтад энэ мөчөөс хойш засах боломжгүй.</div>
+            <div class="mrow"><button type="button" class="mbtn alt" id="againSubmit">Дахин үзэх</button></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gstep" data-step="5" hidden>
+        <h3>6. Аман шалгалт — 5 даалгавар, 10 минут</h3>
+        <p class="body">Бичгийн шалгалтын дараа аман шалгалт орно. Тангараглагч 2 хүн 5 шалгуулагчийг зэрэг үнэлнэ. Эх бичвэрийг чанга унших, асуултад хариулах гэсэн 5 даалгавар. Асуултыг урьдчилан өгөхгүй, зөвхөн эх бичвэрийг өгнө. Сонсохгүй бол «Дахин нэг удаа удаашруулан хэлж өгөхгүй юу?» гэж асууж болно. Аман шалгалт 3 онооноос доогуур бол бичгийн оноо хичнээн өндөр байсан ч 0-р шат болно.</p>
+        <div class="mock">
+          <div class="mock-bar"><span class="dot"></span>구술시험 · аман шалгалт<span class="sp">5 даалгавар · 10 минут</span></div>
+          <div class="mock-body">
+            <div class="mpass"><b>Эх бичвэр (жишээ):</b> 민수 씨는 일주일 전에 새 집으로 이사했습니다. 새 집은 깨끗하고 방이 큽니다…</div>
+            <div class="mtiles">
+              <div class="mtile"><b>Тангараглагч 2</b><span>нэг дор үнэлнэ</span></div>
+              <div class="mtile"><b>Шалгуулагч 5</b><span>нэг танхимд</span></div>
+            </div>
+            <div class="mquote">
+              <div class="ko">«Дахин нэг удаа удаашруулан хэлж өгөхгүй юу?»</div>
+              <div class="mn">Ойлгохгүй, сонсохгүй үед ингэж хүсэж болно.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mnav">
+        <button type="button" class="back" id="gPrev" disabled>← Өмнөх</button>
+        <button type="button" class="next" id="gNext">Дараах →</button>
+      </div>
+    </div>
+
+    <h3 class="h3">Шалгалтын хуудасны бодит зураг</h3>
+    <p class="p">Эдгээр нь 2016.06.22-нд Хууль зүйн яамнаас олон нийтэд нийтэлсэн «Нийгмийн нэгдлийн хөтөлбөрийн урьдчилсан үнэлгээний жишээ 55 даалгавар» — нийтийн жишээ, жинхэнэ шалгалтын нууц биш. Зургийг дарж томруулж үзнэ.</p>
+    <div class="paper">
+      <button type="button" data-lb="paper1.jpg" data-cap="Бичгийн шалгалт · 1-р хуудас (1–2 даалгаврын жишээтэй)">
+        <img src="paper1.jpg" alt="Бичгийн шалгалтын эхний хуудасны зураг" loading="lazy">
+      </button>
+      <div class="cap"><b>Бичгийн шалгалтын 1-р хуудас.</b> «답은 반드시 답안지에 기입하시오» гэсэн толгой болон 1–2 даалгаврын &lt;보기&gt; жишээ.</div>
+    </div>
+    <div class="paper">
+      <button type="button" data-lb="paper2.jpg" data-cap="Аман шалгалт · хуудас 13 (эх бичвэр ба 5 асуулт)">
+        <img src="paper2.jpg" alt="Аман шалгалтын хуудасны зураг" loading="lazy">
+      </button>
+      <div class="cap"><b>Аман шалгалтын хуудас (13-р хуудас).</b> Эх бичвэр болон 5 асуулт. Асуултын агуулгыг шалгалтын өдөр л өгнө.</div>
+    </div>
+
+    <h3 class="h3">Оноо ба шат (2026 оны дүрэм)</h3>
+    <div class="score-card">
+      <div class="big">
+        <div class="cell"><b>75 оноо</b><span>Бичгийн · 50 даалгавар × 1.5 (сонголт 48 + бичих 2) · 60 минут</span></div>
+        <div class="cell"><b>25 оноо</b><span>Аман · 5 даалгавар × 5 · 10 минут</span></div>
+      </div>
+      <div class="stage-table">
+        <div class="st-row"><span class="st-n">0-р шат</span><span class="st-r">0–2</span><span>0-р шатны суурь хичээл</span></div>
+        <div class="st-row"><span class="st-n">1-р шат</span><span class="st-r">3–20</span><span>Анхан 1 · 100 цаг</span></div>
+        <div class="st-row"><span class="st-n">2-р шат</span><span class="st-r">21–40</span><span>Анхан 2 · 100 цаг</span></div>
+        <div class="st-row"><span class="st-n">3-р шат</span><span class="st-r">41–60</span><span>Дунд 1 · 100 цаг</span></div>
+        <div class="st-row"><span class="st-n">4-р шат</span><span class="st-r">61–80</span><span>Дунд 2 · 100 цаг</span></div>
+        <div class="st-row"><span class="st-n">5-р шат</span><span class="st-r">81–100</span><span>Нийгмийн ойлголт · 50 цаг</span></div>
+      </div>
+      <div class="sheet-note warn">※ Аман шалгалт 3 онооноос доогуур бол бичгийн оноо хичнээн өндөр байсан ч 0-р шат.</div>
+      <div class="sheet-note ok">85 онооноос дээш — оноо гарсан өдрөөс 2 жилийн дотор сургалтгүйгээр «оршин суух хүсэлт гаргагчийн нэгдсэн үнэлгээ»-д шууд орж болно. (Энэ нь дүүргэлт биш, зөвхөн оршин суух суурь мэдлэгийн нөхцөлийг хангана.)</div>
+      <div class="sheet-note">Аман 1 даалгавар (5 оноо) = бичгийн 3.3 даалгавартай тэнцэнэ.</div>
+    </div>
+
+    <p class="p" style="margin-top:14px">Жишээ даалгаврын эх: Хууль зүйн яам, «Нийгмийн нэгдлийн хөтөлбөрийн урьдчилсан үнэлгээний жишээ» (2016.06.22). Оноо, шалгалтын дүрэм: kiiptest.org (2026).</p>
+  </section>
+
+  <section data-sec="cheat" id="sec-cheat" hidden>
+    <div class="sechead">
+      <h2>Сүүлийн давталт</h2>
+      <p>Гол дүрэм 16 ба Солонгос соёлын 8 чухал зүйл. Шалгалтын өмнө нэг удаа уншина уу.</p>
+    </div>
+    <div id="cheatList"></div>
+  </section>
+
+</main>
+
+<div class="bar">
+  <button type="button" class="bar-in" id="bar" aria-label="Оноо ба шат харах">
+    <span class="bar-total"><b id="barTotal">0.0</b><span>/ 100</span></span>
+    <span class="bar-mid">
+      <span id="barW">Бичгийн 0.0 / 75</span>
+      <span id="barO">Аман 0.0 / 25</span>
+    </span>
+    <span class="bar-stage" id="barStage">0-р шат</span>
+  </button>
+</div>
+
+<div id="sheetRoot"></div>
+<div id="lightboxRoot"></div>
+
+<script>const DATA = {"groups": {"g1": {"ko": "[1–2] <보기>와 같이 다음 ( )에 알맞은 것을 고르시오.", "mn": "[1–2] <Жишээ> шиг доорх ( )-т тохирох зүйлийг сонгоно уу.", "ex": {"opts": [{"ko": "책상", "mn": "ширээ"}, {"ko": "의자", "mn": "сандал"}, {"ko": "가방", "mn": "цүнх"}, {"ko": "침대", "mn": "ор"}], "correctIdx": 1, "ko": "이것이 무엇입니까?", "mn": "Энэ юу вэ?", "img": "img1.jpg"}}, "g2": {"ko": "[3–4] <보기>와 같이 밑줄 친 것과 의미가 반대인 것을 고르시오.", "mn": "[3–4] <Жишээ> шиг доогуур зурсан үгтэй утгаараа эсрэг үгийг сонгоно уу.", "ex": {"opts": [{"ko": "없어요", "mn": "байхгүй"}, {"ko": "많아요", "mn": "их"}, {"ko": "적어요", "mn": "цөөн"}, {"ko": "좋아요", "mn": "сайн"}], "correctIdx": 0, "ko_lines": ["가: 방에 책상이 <u>있어요<\/u>?", "나: 아니요, ( )."], "mn_lines": ["А: Өрөөнд ширээ <u>байна<\/u> уу?", "Б: Үгүй ээ, ( )."]}}, "g3": {"ko": "[5–6] <보기>와 같이 다음 ( )에 가장 알맞은 것을 고르시오.", "mn": "[5–6] <Жишээ> шиг доорх ( )-т хамгийн тохирохыг сонгоно уу.", "ex": {"opts": [{"ko": "가", "mn": "—"}, {"ko": "를", "mn": "объектын тийн ялгал"}, {"ko": "에", "mn": "—"}, {"ko": "와", "mn": "—"}], "correctIdx": 1, "ko_lines": ["친구와 같이 차( ) 마셨어요."], "mn_lines": ["Найзтайгаа хамт цай ( ) уусан."]}}, "g4": {"ko": "[7–8] 다음 ( )에 가장 알맞은 것을 고르시오.", "mn": "[7–8] Доорх ( )-т хамгийн тохирохыг сонгоно уу."}, "g5": {"ko": "[11–12] 다음 ( )에 가장 알맞은 것을 고르시오.", "mn": "[11–12] Доорх ( )-т хамгийн тохирохыг сонгоно уу."}, "g6": {"ko": "[13–14] 밑줄 친 것과 의미가 반대인 말로 다음 ( ) 안에 들어갈 알맞은 것을 고르시오.", "mn": "[13–14] Доогуур зурсан үгтэй утгаараа эсрэг үгнээс ( )-т тохирохыг сонгоно уу."}, "g7": {"ko": "[15–18] 다음 ( )에 알맞은 것을 고르시오.", "mn": "[15–18] Доорх ( )-т тохирохыг сонгоно уу."}, "g8": {"ko": "[21–22] 다음 ( )에 알맞은 것을 고르시오.", "mn": "[21–22] Доорх ( )-т тохирохыг сонгоно уу."}, "g9": {"ko": "[23–24] 밑줄 친 것과 의미가 반대인 말로 다음 ( ) 안에 들어갈 알맞은 것을 고르시오.", "mn": "[23–24] Доогуур зурсан үгтэй утгаараа эсрэг үгнээс ( )-т тохирохыг сонгоно уу."}, "g10": {"ko": "[25–26] 다음 ( )에 가장 알맞은 것을 고르시오.", "mn": "[25–26] Доорх ( )-т хамгийн тохирохыг сонгоно уу."}, "g11": {"ko": "[27–28] 다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "[27–28] Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу."}, "g12": {"ko": "[31–32] 다음 ( )에 알맞은 것을 고르시오.", "mn": "[31–32] Доорх ( )-т тохирохыг сонгоно уу."}, "g13": {"ko": "[33–34] 다음 ( )에 공통적으로 들어갈 말을 고르시오.", "mn": "[33–34] Доорх ( )-т бүгдэд нь тохирох үгийг сонгоно уу."}, "g14": {"ko": "[35–36] 다음 ( )에 가장 알맞은 것을 고르시오.", "mn": "[35–36] Доорх ( )-т хамгийн тохирохыг сонгоно уу."}, "g15": {"ko": "[37–38] 다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "[37–38] Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу."}, "g16": {"ko": "[41–43] 아래의 질문에 맞는 답을 고르시오.", "mn": "[41–43] Доорх асуултад тохирох хариултыг сонгоно уу."}, "g17": {"ko": "[44–46] 아래의 질문에 맞는 답을 고르시오.", "mn": "[44–46] Доорх асуултад тохирох хариултыг сонгоно уу."}, "g18": {"ko": "[47–48] 아래의 질문에 맞는 답을 고르시오.", "mn": "[47–48] Доорх асуултад тохирох хариултыг сонгоно уу."}, "g19": {"ko": "[주관식 1–2] 다음 대화를 읽고 ( )에 알맞은 것을 쓰시오.", "mn": "[Бичих даалгавар 1–2] Доорх яриаг уншиж ( )-т тохирох зүйлийг бичнэ үү."}}, "passages": {"ps1": {"ko": "저는 한 달 전에 베트남에서 왔습니다. 저는 아직 한국말을 잘 못합니다. 특히 반말과 높임말이 어려워서 가끔 실수할 때가 있습니다. 며칠 전에도 동네 어른께 “빨리 와.”하고 잘못 말해서 정말 죄송했습니다. 빨리 한국말을 배워서 앞으로는 실수 없이 ( ㉠ ).", "mn": "Би сарын өмнө Вьетнамаас ирсэн. Би солонгос хэлийг одоо хүртэл сайн мэдэхгүй байна. Ялангуяа хүндэтгэлгүй хэл (반말) болон хүндэтгэлийн хэл (높임말) хэцүү тул заримдаа алдаа гаргадаг. Саяхан ч гэсэн хорооны настай хүнд «түргэн ирээрэй» гэж буруу хэлчихсэн болохоор үнэхээр уучлалт гуйсан. Солонгос хэлийг түргэн сурч, цаашид алдаагүй ( ㉠ )."}, "ps2": {"ko": "오늘 늦잠을 자서 회사에 늦을까 봐 급하게 뛰어나갔습니다. 택시를 타고 겨우 제 시간에 회사에 도착했습니다. 그런데 가방을 보니 휴대 전화가 없었습니다. 사무실 전화로 몇 번이나 걸어 봐도 아무도 받지 않았습니다. 휴대 전화가 비싼데 그걸 잃어버려서 ( ㉠ ). 그런데 퇴근해서 집에 가 보니 책상 위에 휴대 전화가 있었습니다. 정말 다행이었습니다. 앞으로 좀 차분하게 행동하는 습관을 키워야 할 것 같습니다.", "mn": "Өнөөдөр оройтож унтаад компанидаа хоцрох вий гээд яарч гүйж гарсан. Такси барьж яаран цагтаа компанидаа ирсэн. Гэтэл цүнхээ харахад гар утас байсангүй. Оффисын утсаар хэдэн удаа залгасан ч хэн ч авсангүй. Гар утас үнэтэй болохоор түүнийгээ алдчихсандаа ( ㉠ ). Гэтэл ажлаа тараад гэртээ харвал ширээн дээр гар утас нь байсан. Үнэхээр азтай байсан. Цаашид бага зэрэг тайван аашлах дадал хэвшүүлэх хэрэгтэй бололтой."}, "ps3": {"ko": "“건강을 잃으면 모두 잃는 것이다.”라는 말이 있다. 이 말은 건강을 지키는 것이 무엇보다 중요하다는 뜻이다. 행복한 삶을 위해서는 건강이 바탕이 되어야 한다. ㉠이를 위해서는 꾸준한 운동이 가장 기본적인 방법이다. 운동을 위해서 시간을 따로 내기 어려우면, ( ㉡ ) 좋은 방법이다. 예를 들어 엘리베이터를 이용하는 대신 계단으로 다니거나, 가까운 곳은 차를 타지 않고 걸어가는 것도 좋은 운동이 될 수 있다.", "mn": "«Эрүүл мэндээ алдвал бүгдийг алдана» гэдэг үг бий. Энэ нь эрүүл мэндээ хамгаалах нь бүхнээс чухал гэсэн утгатай. Аз жаргалтай амьдралын тулд эрүүл мэнд нь суурь байх ёстой. ㉠Үүний тулд тогтмол дасгал хийх нь хамгийн үндсэн арга юм. Дасгал хийхэд тусдаа цаг гаргах нь хэцүү бол, ( ㉡ ) сайн арга юм. Жишээлбэл, цахилгаан шат ашиглахын оронд шатаар явах, ойрхон газар машин унахаас татгалзаж явган явах ч сайн дасгал болж чадна."}, "ps4": {"ko": "요즘 들어 서울 같은 대도시에서도 농사를 짓는 사람들이 늘고 있다. 이들은 ‘주말 농장’을 하는 사람들로, ‘도시 농부’라고도 불린다. ‘주말 농장’이란 도시에 사는 사람이 농장주로부터 땅을 빌려 주말이나 휴일에 와서 농사를 지을 수 있도록 만든 농장을 말한다. 보통 키우기 쉽고 비교적 빠른 시간 안에 수확이 가능한 상추나 호박, 고추 등의 채소를 재배하는 경우가 많다. 주말 농장을 통해 자기가 직접 키운 농작물을 먹는 기쁨도 누리고, 자연을 가까이 느낄 수 있기 때문에 ( ㉠ ).", "mn": "Сүүлийн үед Сөүл зэрэг том хотуудад ч тариалан эрхэлдэг хүмүүс нэмэгдэж байна. Тэд «амралтын өдрийн ферм» хийдэг хүмүүс бөгөөд «хотын тариачин» гэж ч нэрлэгддэг. «Амралтын өдрийн ферм» гэдэг нь хотод амьдардаг хүн фермийн эзнээс газар түрээслэн амралтын өдөр эсвэл баярын өдрүүдэд ирж тариалан эрхлэх боломжтой болгон байгуулсан ферм юм. Ихэвчлэн ургуулахад хялбар, харьцангуй богино хугацаанд ургац авах боломжтой салат навч, хулуу, халуун чинжүү зэрэг ногоог тарих нь их байдаг. Амралтын өдрийн фермээр дамжуулан өөрийн гараар ургуулсан ургацаа идэх баяр баясгаланг мэдэрч, байгальд ойрхон байж чаддаг тул ( ㉠ )."}, "ps5": {"ko": "한글은 다른 문자와는 다르게, 누가 언제 창제했는지 정확하게 알려져 있는 글자이다. 한글은 1443년 조선 시대에 세종대왕에 의해 만들어져서 반포되었다. 한글의 옛 이름은 ‘훈민정음’으로, 이는 ‘백성을 가르치는 바른 소리’라는 뜻이다. 한글의 자음은 발음 기관을 본뜨고, 모음은 하늘, 땅, 사람의 모양을 본떠 만들었다. 한글은 쉽게 배울 수 있어서 보통 사람들도 금방 사용할 수 있었다.", "mn": "Солонгос бичиг (Хангыл) нь бусад бичгээс ялгаатай нь хэн, хэзээ зохиосон нь тодорхой мэдэгддэг бичиг юм. Хангыл нь 1443 онд Жосон улсын үед Сэжон хаанаар зохиогдож, дэлгэрүүлсэн. Хангылын хуучин нэр нь «Хүнминжонъым» бөгөөд энэ нь «ард түмнийг сургах зөв дуу» гэсэн утгатай. Хангылын гийгүүлэгч нь дуудлагын эрхтнийг, эгшиг нь тэнгэр, газар, хүний дүрсийг дуурайлан бүтээсэн. Хангыл нь сурахад хялбар тул энгийн ард түмэн ч шууд ашиглаж чаддаг байсан."}, "ps6": {"ko": "한국 음식 하면, 먼저 김치를 떠올리는 사람들이 많다. 하지만 한국의 음식은 김치 외에도 매우 다양하다. 조리법으로 보면 장류나 김치 같은 저장식품도 발달하였지만 각종 국이나 찌개 등 끓여 먹는 음식, 찜 요리처럼 찌거나 삶아 먹는 음식, 각종 전처럼 부쳐 먹는 음식 등 다양한 조리법이 있다. 음식의 재료로 보면 삼면이 바다로 둘러싸여 있기 때문에 해산물을 이용한 음식이 많다. 반면 바다가 가깝지 않은 지역은 지역적인 특성상 육류와 채소를 이용한 음식이 발달하였다. 이처럼 한국 음식에는 환경과 지역에 따라 그 특성에 맞는 다양한 식재료가 사용된다.", "mn": "Солонгос хоол гэхэд хүмүүсийн олонх нь хамгийн түрүүнд кимчийг санадаг. Гэвч Солонгосын хоол зөвхөн кимчээс гадна маш олон янз байдаг. Бэлтгэх аргаас нь авч үзвэл шанз, кимчи зэрэг хадгалагддаг хоолыг ч хөгжүүлсэн боловч янз бүрийн шөл, шөлтэй хоол (찌개) зэрэг буцалгаж иддэг хоол, жигнэх эсвэл чанаж иддэг хоол, янз бүрийн цайруулсан хуушуур (전) зэрэг шарж иддэг хоол гэх мэт бэлтгэх олон арга бий. Хоолны орцоос нь авч үзвэл гурван талаараа далайгаар хүрээлэгдсэн тул далайн бүтээгдэхүүн ашигласан хоол их байдаг. Харин далайгаас хол бүс нутагт орон нутгийн онцлогоос хамааран мах, ногоо ашигласан хоол хөгжсөн. Ийнхүү Солонгосын хоолонд байгаль орчин, бүс нутгаас хамааран түүний онцлогт тохирсон олон янзын орц хэрэглэгддэг."}}, "questions": [{"n": 1, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g1", "groupFirst": true, "passage": null, "ko": "여기는 어디입니까?", "mn": "Энэ газар хаана вэ?", "opts": [{"ko": "교실", "mn": "анги"}, {"ko": "침실", "mn": "унтлагын өрөө"}, {"ko": "사무실", "mn": "оффис"}, {"ko": "화장실", "mn": "бие засах газар"}], "correct": 2, "ans_ko": "사무실", "exp": "Зурагт ширээ, компьютер бүхий оффис харагдаж байна. 교실=анги, 침실=унтлагын өрөө, 화장실=бие засах газар.", "img": "img2.jpg", "imgAlt": "Офисийн зураг — ширээ, компьютер"}, {"n": 2, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g1", "groupFirst": false, "passage": null, "ko": "지금 뭐 해요?", "mn": "Одоо юу хийж байна вэ?", "opts": [{"ko": "출근해요", "mn": "ажилдаа явж байна"}, {"ko": "청소해요", "mn": "цэвэрлэж байна"}, {"ko": "빨래해요", "mn": "хувцас угааж байна"}, {"ko": "요리해요", "mn": "хоол хийж байна"}], "correct": 1, "ans_ko": "청소해요", "exp": "Зурагт охин тоос сорогчоор цэвэрлэж байна. «цэвэрлэх» нь 청소해요, «хувцас угаах» нь 빨래해요, «хоол хийх» нь 요리해요.", "img": "img3.jpg", "imgAlt": "Тоос сорогчоор цэвэрлэж буй охин"}, {"n": 3, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g2", "groupFirst": true, "passage": null, "ko": "가: 가방이 <u>무거워요<\/u>? 도와줄까요?\n나: 아니요, 괜찮아요. ( ).", "mn": "А: Цүнх <u>хүнд<\/u> үү? Тусалж өгөх үү?\nБ: Үгүй ээ, зүгээр ээ. ( ).", "opts": [{"ko": "짧아요", "mn": "богино"}, {"ko": "많아요", "mn": "их"}, {"ko": "작아요", "mn": "жижиг"}, {"ko": "가벼워요", "mn": "хөнгөн"}], "correct": 3, "ans_ko": "가벼워요", "exp": "«무거워요» (хүнд) гэдгийн эсрэг үг нь «가벼워요» (хөнгөн)."}, {"n": 4, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g2", "groupFirst": false, "passage": null, "ko": "가: 의자가 너무 <u>높아서<\/u> 불편해요.\n나: 그럼 여기 앉으세요. 이 의자는 좀 ( ).", "mn": "А: Сандал нь хэт <u>өндөр<\/u> байна, тавгүй байна.\nБ: Тэгвэл энд суугаарай. Энэ сандал бага зэрэг ( ).", "opts": [{"ko": "커요", "mn": "том"}, {"ko": "낮아요", "mn": "нам"}, {"ko": "길어요", "mn": "урт"}, {"ko": "넓어요", "mn": "өргөн"}], "correct": 1, "ans_ko": "낮아요", "exp": "«높아요» (өндөр) гэдгийн эсрэг үг нь «낮아요» (нам)."}, {"n": 5, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g3", "groupFirst": true, "passage": null, "ko": "아침마다 공원( ) 산책해요.", "mn": "Өглөө бүр цэцэрлэгт хүрээлэн( ) зугаалдаг.", "opts": [{"ko": "에게", "mn": "хүнд (кому)"}, {"ko": "이", "mn": "тийн ялгал"}, {"ko": "은", "mn": "сэдэв"}, {"ko": "에서", "mn": "газарт / -аас"}], "correct": 3, "ans_ko": "에서", "exp": "«공원에서 산책해요» = цэцэрлэгт хүрээлэнд зугаална. Үйлдэл болж буй газрыг «에서» заана."}, {"n": 6, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g3", "groupFirst": false, "passage": null, "ko": "가: 서울에서 부산( ) 버스로 얼마나 걸려요?\n나: 고속버스로 가면 4시간 30분쯤 걸릴 거예요.", "mn": "А: Сөүлээс Пусан( ) автобусаар хэр удаан явдаг вэ?\nБ: Хурдны автобусаар явбал 4 цаг 30 минут орчим болно.", "opts": [{"ko": "도", "mn": "ч / бас"}, {"ko": "부터", "mn": "-аас"}, {"ko": "까지", "mn": "хүртэл"}, {"ko": "하고", "mn": "болон / -тэй"}], "correct": 2, "ans_ko": "까지", "exp": "«서울에서 부산까지» = Сөүлээс Пусан хүртэл. Эхлэх цэгийг 에서, төгсгөлийг 까지 заана."}, {"n": 7, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g4", "groupFirst": true, "passage": null, "ko": "가: 흐엉 씨 오늘 저녁에 함께 식사를 ( )?\n나: 네, 좋아요.", "mn": "А: Хыонг аа, өнөө орой хамт хооллох ( )?\nБ: Тийм ээ, сайн.", "opts": [{"ko": "할까요", "mn": "хамтдаа … уу? (санал)"}, {"ko": "했어요", "mn": "өнгөрсөн цаг"}, {"ko": "하세요", "mn": "хүндэтгэлт тушаал"}, {"ko": "한 적 있어요", "mn": "хийж үзсэн"}], "correct": 0, "ans_ko": "할까요", "exp": "Хамтдаа хийх санал асуух «-(으)ㄹ까요?» хэлбэр. «식사를 할까요?» = хооллох уу?"}, {"n": 8, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g4", "groupFirst": false, "passage": null, "ko": "날씨가 흐려요. 곧 비가 ( ).", "mn": "Цаг агаар үүлэрхэж байна. Удахгүй бороо ( ).", "opts": [{"ko": "오세요", "mn": "ороорой (хүндэтгэл)"}, {"ko": "왔어요", "mn": "ирсэн (өнгөрсөн)"}, {"ko": "오지요", "mn": "-겠지요"}, {"ko": "올 것 같아요", "mn": "орох бололтой"}], "correct": 3, "ans_ko": "올 것 같아요", "exp": "«-(으)ㄹ 것 같아요» = … юм шиг байна / … бололтой. Удахгүй бороо орох бололтой гэсэн утга."}, {"n": 9, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps1", "ko": "㉠에 알맞은 것은?", "mn": "㉠-д тохирох нь?", "opts": [{"ko": "말했습니다", "mn": "ярьсан (өнгөрсөн)"}, {"ko": "말하고 싶습니다", "mn": "ярихыг хүсэж байна"}, {"ko": "말하고 있습니다", "mn": "ярьж байна (одоо)"}, {"ko": "말하지 않았습니다", "mn": "яриагүй"}], "correct": 1, "ans_ko": "말하고 싶습니다", "exp": "«앞으로는 실수 없이 말하고 싶습니다» = цаашид алдаагүй ярихыг хүсэж байна. Хүслээ «-고 싶다»-аар илэрхийлнэ."}, {"n": 10, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps1", "ko": "이 사람은 왜 어른께 반말을 했습니까?", "mn": "Энэ хүн настай хүнд яагаад хүндэтгэлгүй хэлбэрээр (반말) хэлсэн бэ?", "opts": [{"ko": "한국말을 아직 잘 못합니다.", "mn": "Солонгос хэлийг одоо хүртэл сайн мэдэхгүй."}, {"ko": "동네 어른과 친하지 않습니다.", "mn": "Хорооны настай хүнтэй дотно биш."}, {"ko": "베트남에서 알고 지낸 어른입니다.", "mn": "Вьетнамд таньдаг байсан настай хүн."}, {"ko": "높임말로 이야기하고 싶지 않습니다.", "mn": "Хүндэтгэлийн хэлээр ярихыг хүсэхгүй байна."}], "correct": 0, "ans_ko": "한국말을 아직 잘 못합니다.", "exp": "Өгүүлбэрт «Би солонгос хэлийг одоо хүртэл сайн мэдэхгүй» гэж шууд бичсэн тул ①."}, {"n": 11, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g5", "groupFirst": true, "passage": null, "ko": "아이들이 잘한 일이 있을 때는 바로바로 ( ) 주는 것이 좋아요.", "mn": "Хүүхдүүд сайн зүйл хийсэн үед тэр даруй ( ) нь сайн.", "opts": [{"ko": "혼내", "mn": "захих / загнах"}, {"ko": "칭찬해", "mn": "магтаж"}, {"ko": "꾸중해", "mn": "зэмлэж"}, {"ko": "소개해", "mn": "танилцуулж"}], "correct": 1, "ans_ko": "칭찬해", "exp": "«칭찬해 주다» = магтаж өгөх. 혼내다, 꾸중하다 нь хоёулаа «загнах» гэсэн утгатай."}, {"n": 12, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g5", "groupFirst": false, "passage": null, "ko": "요즘은 휴대 전화로 사진을 찍고 친구에게 바로 ( ) 수 있어요.", "mn": "Одоо үед гар утсаар зураг авч найздаа шууд ( ) болно.", "opts": [{"ko": "발급할", "mn": "олгох / гаргах"}, {"ko": "작성할", "mn": "бичих / бөглөх"}, {"ko": "전송할", "mn": "илгээх"}, {"ko": "신청할", "mn": "хүсэлт гаргах"}], "correct": 2, "ans_ko": "전송할", "exp": "«전송하다» = (зураг, файл) илгээх. «친구에게 바로 전송할 수 있어요» = найздаа шууд илгээж болно."}, {"n": 13, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g6", "groupFirst": true, "passage": null, "ko": "가: <u>두꺼운<\/u> 옷을 입었는데도 좀 춥네요.\n나: 추울 때는 두꺼운 옷 하나보다 ( ) 옷을 여러 개 입는 게 더 좋대요.", "mn": "А: <u>Зузаан<\/u> хувцас өмссөн ч бага зэрэг хүйтэн байна.\nБ: Хүйтэн үед зузаан хувцас нэг өмсөхөөс ( ) хувцсыг хэд хэдэн давхар өмсөх нь илүү сайн гэдэг.", "opts": [{"ko": "얇은", "mn": "нийтгэр"}, {"ko": "좁은", "mn": "нарийн"}, {"ko": "무거운", "mn": "хүнд"}, {"ko": "따뜻한", "mn": "дулаан"}], "correct": 0, "ans_ko": "얇은", "exp": "«두꺼운» (зузаан) гэдгийн эсрэг үг нь «얇은» (нийтгэр)."}, {"n": 14, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g6", "groupFirst": false, "passage": null, "ko": "가: 메이 씨 오늘 학교에 <u>왔어요<\/u>?\n나: 아니요, 오늘도 ( ). 많이 아픈가 봐요.", "mn": "А: Мэй аа, өнөөдөр сургуульд <u>ирсэн<\/u> үү?\nБ: Үгүй ээ, өнөөдөр ч ( ). Их өвчтэй бололтой.", "opts": [{"ko": "다녔어요", "mn": "явж байсан"}, {"ko": "지각했어요", "mn": "хоцорсон"}, {"ko": "결석했어요", "mn": "тасалсан"}, {"ko": "등록했어요", "mn": "бүртгүүлсэн"}], "correct": 2, "ans_ko": "결석했어요", "exp": "«학교에 왔어요?» (ирсэн үү?) гэдгийн эсрэг утга нь «결석했어요» (тасалсан). Тасалдал, хоцролтыг ажилд биш сургуульд хэрэглэдэг."}, {"n": 15, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g7", "groupFirst": true, "passage": null, "ko": "아까 ( ) 음식이 잘못됐나 봐요. 소화가 잘 안 되는데요.", "mn": "Саяхан ( ) хоол муудсан бололтой. Хоол боловсрохгүй байна.", "opts": [{"ko": "먹은", "mn": "идсэн"}, {"ko": "먹는", "mn": "иддэг"}, {"ko": "먹을", "mn": "идох"}, {"ko": "먹었을", "mn": "идсэн байх"}], "correct": 0, "ans_ko": "먹은", "exp": "Өнгөрсөн цагийн тодотгол «-(으)ㄴ» → «아까 먹은 음식» = саяхан идсэн хоол."}, {"n": 16, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g7", "groupFirst": false, "passage": null, "ko": "제가 지금 ( ) 회사는 무역과 관련된 일을 하는 곳이에요.", "mn": "Миний одоо ( ) компани нь гадаад худалдаатай холбоотой ажил хийдэг газар юм.", "opts": [{"ko": "다닐", "mn": "явна (ирээдүй)"}, {"ko": "다니는", "mn": "явж байгаа (одоо)"}, {"ko": "다니던", "mn": "явдаг байсан (өнгөрсөн)"}, {"ko": "다녔던", "mn": "явж байсан (өнгөрсөн)"}], "correct": 1, "ans_ko": "다니는", "exp": "«지금 다니는 회사» = одоо ажиллаж байгаа компани. Одоо үеийн тодотгол «-는»."}, {"n": 17, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g7", "groupFirst": false, "passage": null, "ko": "한국에 ( ) 벌써 반년이 다 되었습니다.", "mn": "Солонгосод ( ) аль хэдийн хагас жил болж байна.", "opts": [{"ko": "온 지", "mn": "ирээд (хугацаа)"}, {"ko": "오면서", "mn": "ирэхдээ"}, {"ko": "오다가", "mn": "ирэх зуураа"}, {"ko": "오려고", "mn": "ирье гэж"}], "correct": 0, "ans_ko": "온 지", "exp": "«-(으)ㄴ 지» + хугацаа = … болсны …; «한국에 온 지 반년» = Солонгосод ирээд хагас жил."}, {"n": 18, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g7", "groupFirst": false, "passage": null, "ko": "가: 흐엉 씨, 이제는 매운 음식도 잘 먹네요.\n나: 네, 처음에는 못 먹었는데 이제는 익숙해져서 잘 ( ).", "mn": "А: Хыонг аа, одоо халуун ногоотой хоолыг ч сайн иддэг болжээ.\nБ: Тийм ээ, эхэндээ идэж чаддаггүй байсан боловч одоо дасаад сайн ( ).", "opts": [{"ko": "먹어 봤어요", "mn": "идэж үзсэн"}, {"ko": "먹어야 해요", "mn": "идэх ёстой"}, {"ko": "먹어도 돼요", "mn": "идэж болно"}, {"ko": "먹게 됐어요", "mn": "иддэг болсон"}], "correct": 3, "ans_ko": "먹게 됐어요", "exp": "«-게 되다» = … болсон / болжээ (өөрчлөлт). Эхэндээ иддэггүй байснаас одоо иддэг болсон."}, {"n": 19, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps2", "ko": "㉠에 가장 알맞은 것은?", "mn": "㉠-д хамгийн тохирох нь?", "opts": [{"ko": "너무 피곤했습니다.", "mn": "хэт ядарсан."}, {"ko": "정말 속상했습니다.", "mn": "үнэхээр сэтгэл хорссон."}, {"ko": "기분이 상쾌했습니다.", "mn": "сэтгэл сэргэсэн."}, {"ko": "외로운 마음이 들었습니다.", "mn": "ганцаардсан."}], "correct": 1, "ans_ko": "정말 속상했습니다.", "exp": "Үнэтэй гар утсаа алдчихсандаа сэтгэл хорссон байна. «속상하다» = сэтгэл хорсох, гомдох."}, {"n": 20, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps2", "ko": "위 글의 내용에 알맞은 것은?", "mn": "Дээрх зүйлийн агуулгад тохирох нь?", "opts": [{"ko": "이 사람은 오늘 회사에 늦었습니다.", "mn": "Энэ хүн өнөөдөр компанидаа хоцорсон."}, {"ko": "이 사람은 성격이 차분한 편입니다.", "mn": "Энэ хүн тайван зантай хүн."}, {"ko": "이 사람은 휴대 전화를 집에 두고 왔습니다.", "mn": "Энэ хүн гар утсаа гэртээ үлдээсэн."}, {"ko": "이 사람은 다른 사람의 휴대 전화를 사용했습니다.", "mn": "Энэ хүн өөр хүний гар утсыг ашигласан."}], "correct": 2, "ans_ko": "이 사람은 휴대 전화를 집에 두고 왔습니다.", "exp": "Гэртээ харвал ширээн дээр гар утас нь байсан → гэртээ үлдээсэн. ① хоцрох вий гээд гүйсэн ч цагтаа ирсэн, ② өөрөө «тайван аашлах дадал хэвшүүлэх хэрэгтэй» гэсэн, ④ оффисын утсаар залгасан."}, {"n": 21, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g8", "groupFirst": true, "passage": null, "ko": "아기가 태어난 것을 신고하려면 주민센터에 가서 ( )를 작성하면 된다.", "mn": "Хүүхэд төрснийг мэдэгдэхийн тулд дүүргийн засаг захиргааны төвд (주민센터) очиж ( ) бичих хэрэгтэй.", "opts": [{"ko": "출생신고서", "mn": "төрсний мэдүүлгийн маягт"}, {"ko": "혼인신고서", "mn": "гэрлэлтийн мэдүүлэг"}, {"ko": "분실신고서", "mn": "алдсаны мэдүүлэг"}, {"ko": "개명신고서", "mn": "нэр солих мэдүүлэг"}], "correct": 0, "ans_ko": "출생신고서", "exp": "«출생» = төрсөн, «신고서» = мэдүүлгийн маягт. Хүүхэд төрснийг бүртгүүлэх маягт."}, {"n": 22, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g8", "groupFirst": false, "passage": null, "ko": "늦게 일어나서 택시를 탔는데 현금이 없어서 카드로 ( ).", "mn": "Оройтож босоод такси барьсан ч бэлэн мөнгө байхгүй болохоор картаар ( ).", "opts": [{"ko": "빌렸다", "mn": "зээлсэн"}, {"ko": "문의했다", "mn": "асуусан"}, {"ko": "도착했다", "mn": "ирсэн"}, {"ko": "계산했다", "mn": "тооцоо хийсэн"}], "correct": 3, "ans_ko": "계산했다", "exp": "«카드로 계산하다» = картаар тооцоо хийх."}, {"n": 23, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g9", "groupFirst": true, "passage": null, "ko": "가: 어제 우리 부서 회식이 있었지요? 사람들이 많이 <u>참석했어요<\/u>?\n나: 아니요, 다들 바쁜가 봐요. ( ) 사람들이 많았어요.", "mn": "А: Өчигдөр манай хэлтсийн хамт олны зоог (회식) болсон шүү дээ? Хүмүүс их <u>оролцсон<\/u> уу?\nБ: Үгүй ээ, бүгд завгүй бололтой. ( ) хүмүүс их байсан.", "opts": [{"ko": "참가한", "mn": "оролцсон"}, {"ko": "결석한", "mn": "тасалсан"}, {"ko": "불참한", "mn": "оролцоогүй"}, {"ko": "등록한", "mn": "бүртгүүлсэн"}], "correct": 2, "ans_ko": "불참한", "exp": "«참석하다» (оролцох) гэдгийн шууд эсрэг үг нь «불참하다» (оролцоогүй). «결석» нь сургууль, хичээл тасалдахад хэрэглэгддэг."}, {"n": 24, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g9", "groupFirst": false, "passage": null, "ko": "가: 오늘 집들이를 하는데 이 정도 음식이면 <u>충분하겠지요<\/u>?\n나: 글쎄요, 제 생각에는 좀 ( ) 것 같은데요. 좀 더 준비하는 게 좋겠어요.", "mn": "А: Өнөөдөр шинэ гэртээ хүлээн авалт (집들이) хийнэ, энэ хэмжээний хоол <u>хүрэлцэх<\/u> байх?\nБ: Хмм, миний бодлоор бага зэрэг ( ) юм шиг байна. Бага зэрэг нэмж бэлдсэн нь дээр байх.", "opts": [{"ko": "넘칠", "mn": "хэтрэх"}, {"ko": "남을", "mn": "үлдэх"}, {"ko": "심심할", "mn": "уйтгартай"}, {"ko": "부족할", "mn": "хүрэлцэхгүй"}], "correct": 3, "ans_ko": "부족할", "exp": "«좀 더 준비하는 게 좋겠어요» (бага зэрэг нэмж бэлдсэн нь дээр) гэсэн тул хоол хүрэлцэхгүй, дутуу байна гэсэн утга → «부족할»."}, {"n": 25, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g10", "groupFirst": true, "passage": null, "ko": "가: 추석 때 고향에 내려가려고 하는데 기차표가 있을지 걱정이에요.\n나: 아직 예매를 안 했어요? 저는 일주일 전에 ( ).", "mn": "А: Чусогийн үеэр нутагтаа буух гэж байгаа ч галт тэрэгний тасалбар байгаа эсэхэд санаа зовж байна.\nБ: Одоо хүртэл урьдчилан захиалаагүй юу? Би долоо хоногийн өмнө ( ).", "opts": [{"ko": "예매해 놓았어요", "mn": "урьдчилан захиалчихсан"}, {"ko": "예매 중이에요", "mn": "захиалж байна"}, {"ko": "예매할 리가 없어요", "mn": "захиалах боломжгүй"}, {"ko": "예매하냐고 했어요", "mn": "захиалж байна уу гэж асуусан"}], "correct": 0, "ans_ko": "예매해 놓았어요", "exp": "«-아/어 놓다» = урьдчилан хийчихсэн хэвээр байх. Долоо хоногийн өмнө тасалбараа захиалчихсан гэсэн утга."}, {"n": 26, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g10", "groupFirst": false, "passage": null, "ko": "가: 민수 씨, 어제 무슨 일 있었어요? 전화했는데 전화기가 계속 꺼져 있었어요.\n나: 전화했었어요? 미안해요. 영화를 ( ) 전화기를 꺼 놓았어요.", "mn": "А: Минсу аа, өчигдөр юу болсон юм? Утсаар залгасан ч утас нь байнга унтарсан байсан.\nБ: Залгасан уу? Уучлаарай. Кино ( ) утсаа унтраачихсан байсан.", "opts": [{"ko": "볼 테니까", "mn": "үзэх болохоор"}, {"ko": "본 덕분에", "mn": "үзсэний ачаар"}, {"ko": "볼까 봐", "mn": "үзмээр байна уу?"}, {"ko": "보느라고", "mn": "үзэж байгаад"}], "correct": 3, "ans_ko": "보느라고", "exp": "«-느라고» = өөр ажил хийж байгаад (түүнээс болж). Кино үзэж байгаад утсаа унтраасан."}, {"n": 27, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g11", "groupFirst": true, "passage": null, "ko": "다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу.", "opts": [{"ko": "지난번에 본 영화가 얼마나 <u>재미있을지<\/u> 몰라요.", "mn": "Сүүлд үзсэн кино хэр <u>сонирхолтой байхыг<\/u> мэдэхгүй."}, {"ko": "피곤해서 집에 <u>들어가자마자<\/u> 쓰러져서 잤어요.", "mn": "Ядарсан болохоор гэртээ <u>ормогцоо<\/u> унаж унтсан."}, {"ko": "태풍이 <u>오는 바람에<\/u> 비행기 출발이 지연되고 있어요.", "mn": "Хар салхи <u>ирсний улмаас<\/u> нислэгийн хөдөлгөөн саатсаар байна."}, {"ko": "여기가 제가 십 년 전에 <u>일했던<\/u> 회사예요.", "mn": "Энэ бол миний арван жилийн өмнө <u>ажиллаж байсан<\/u> компани."}], "correct": 0, "ans_ko": "① 재미있을지 → 재미있었는지", "exp": "«지난번에 본 영화» нь өнгөрсөн тул «재미있을지» (ирээдүй) биш «얼마나 재미있었는지 몰라요» байх ёстой."}, {"n": 28, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g11", "groupFirst": false, "passage": null, "ko": "다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу.", "opts": [{"ko": "이 산 정상에 <u>올라가면<\/u> 바다가 보인다.", "mn": "Энэ уулын оройд <u>гарвал<\/u> далай харагдана."}, {"ko": "친구와 전화를 하는데 갑자기 전화가 <u>끊었다<\/u>.", "mn": "Найзтайгаа утсаар ярьж байтал гэнэт утас <u>тасарсан<\/u>."}, {"ko": "네 시 반에 은행에 갔는데 이미 문이 <u>닫혔다<\/u>.", "mn": "4 цаг хагаст банкинд очсон ч хаалга нь аль хэдийн <u>хаагдсан<\/u> байсан."}, {"ko": "오랫동안 도망 다니던 도둑이 결국 경찰에게 <u>잡혔다<\/u>.", "mn": "Удаан хугацаанд зугтаж явсан хулгайч эцэст нь цагдаад <u>баригдсан<\/u>."}], "correct": 1, "ans_ko": "② 끊었다 → 끊겼다", "exp": "Утас өөрөө тасрахдаа «전화가 끊겼다» (үйлдэгдэх хэлбэр) гэдэг. «끊다» нь «전화를 끊다» (утас таслах) гэх мэт объект авна."}, {"n": 29, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps3", "ko": "㉠이 가리키는 것은?", "mn": "㉠ нь юуг заасан бэ?", "opts": [{"ko": "삶의 방식을 바꾸는 것", "mn": "амьдралын хэв маягаа өөрчлөх"}, {"ko": "여가 시간을 내는 것", "mn": "чөлөөт цаг гаргах"}, {"ko": "건강을 지키며 사는 것", "mn": "эрүүл мэндээ хамгаалж амьдрах"}, {"ko": "운동 시간을 늘리는 것", "mn": "дасгалын цагийг нэмэгдүүлэх"}], "correct": 2, "ans_ko": "건강을 지키며 사는 것", "exp": "Өмнөх «행복한 삶을 위해서는 건강이 바탕이 되어야 한다» (аз жаргалтай амьдралын тулд эрүүл мэнд суурь байх ёстой) гэсэн өгүүлбэрийг зааж байна."}, {"n": 30, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps3", "ko": "㉡에 가장 알맞은 것은?", "mn": "㉡-д хамгийн тохирох нь?", "opts": [{"ko": "영양제나 건강보조제를 먹는 것도", "mn": "шим тэжээлийн бэлдмэл, эрүүл мэндийн нэмэлт бүтээгдэхүүн идэх нь ч"}, {"ko": "주말에 못 했던 운동을 하는 것도", "mn": "амралтын өдөр хийж амжаагүй дасгалаа хийх нь ч"}, {"ko": "가까운 거리는 대중교통을 이용하는 것도", "mn": "ойрхон зайд нийтийн тээвэр ашиглах нь ч"}, {"ko": "일상생활에서 운동량을 늘리는 것도", "mn": "өдөр тутмын амьдралд хөдөлгөөний хэмжээгээ нэмэгдүүлэх нь ч"}], "correct": 3, "ans_ko": "일상생활에서 운동량을 늘리는 것도", "exp": "Цахилгаан шатны оронд шатаар явах, ойрхон зайд явган явах → өдөр тутмын амьдралд хөдөлгөөнөө нэмэгдүүлэх нь зөв."}, {"n": 31, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g12", "groupFirst": true, "passage": null, "ko": "처음 한국에 왔을 때는 아는 사람도 없고, 모든 것이 다 ( ).", "mn": "Анх Солонгосод ирэхэд таньдаг хүн ч байхгүй, бүх зүйл ( ).", "opts": [{"ko": "낯설었다", "mn": "танил бус байсан"}, {"ko": "익숙했다", "mn": "дассан"}, {"ko": "창피했다", "mn": "ичгүүртэй"}, {"ko": "친근했다", "mn": "дотно"}], "correct": 0, "ans_ko": "낯설었다", "exp": "«낯설다» = танил бус, хачирхалтай санагдах. Анх ирэхэд бүх зүйл танил бус байсан."}, {"n": 32, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g12", "groupFirst": false, "passage": null, "ko": "우리 팀 선수들이 끝까지 최선을 다했지만 ( ) 지고 말았다.", "mn": "Манай багийн тамирчид эцэс хүртэл бүх хүчээ дайчлан тэмцсэн ч ( ) хожигдчихсон.", "opts": [{"ko": "좀처럼", "mn": "амархан биш / бараг"}, {"ko": "그다지", "mn": "тийм ч"}, {"ko": "마침내", "mn": "эцэст нь (сайн утга)"}, {"ko": "결국", "mn": "эцэстээ / төгсгөлд нь"}], "correct": 3, "ans_ko": "결국", "exp": "«결국 …고 말았다» = эцэстээ … болчихсон. «마침내» нь ихэвчлэн сайнаар дуусгалтад хэрэглэгддэг."}, {"n": 33, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g13", "groupFirst": true, "passage": null, "ko": "다음 ( )에 공통적으로 들어갈 말을 고르시오.", "mn": "Доорх ( )-т бүгдэд нь тохирох үгийг сонгоно уу.", "opts": [{"ko": "키우다", "mn": "өсгөх / хөгжүүлэх"}, {"ko": "돌보다", "mn": "халамжлах"}, {"ko": "살리다", "mn": "аврах / амьдруулах"}, {"ko": "보살피다", "mn": "асрах / халамжлах"}], "correct": 0, "ans_ko": "키우다", "exp": "«키우다» нь гөлөг өсгөх, компанийг том болгох, бүтээлч чадварыг хөгжүүлэх гэсэн бүх утгыг агуулна.", "lines_ko": ["흐엉 씨는 지난달부터 강아지를 한 마리 ( ).", "압둘은 열심히 일해서 작은 회사를 십 년 만에 큰 기업으로 ( ).", "아이의 창의력을 ( ) 위해서는 아이의 생각을 막지 말고 잘 들어줘야 한다."], "lines_mn": ["Хыонг өнгөрсөн сараас гөлөг нэг ( ).", "Абдул хичээнгүй ажилласнаар жижиг компаниа арван жилд том компани болгож ( ).", "Хүүхдийн бүтээлч чадварыг ( ) тулд хүүхдийн бодлыг хориглохгүйгээр сайн сонсох хэрэгтэй."]}, {"n": 34, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g13", "groupFirst": false, "passage": null, "ko": "다음 ( )에 공통적으로 들어갈 말을 고르시오.", "mn": "Доорх ( )-т бүгдэд нь тохирох үгийг сонгоно уу.", "opts": [{"ko": "짓다", "mn": "барих"}, {"ko": "세우다", "mn": "босгох / зогсоох"}, {"ko": "만들다", "mn": "хийх"}, {"ko": "주차하다", "mn": "машин зогсоох"}], "correct": 1, "ans_ko": "세우다", "exp": "«세우다»: 건물을 세우다 (байшин босгох), 계획을 세우다 (төлөвлөгөө гаргах), 차를 세우다 (машин зогсоох) — гурвуулаа тохирно.", "lines_ko": ["이 건물은 40년 전에 ( ) 건물인데 아직도 튼튼하다.", "휴가 때 가족들과 여행을 하려고 하는데 계획 ( ) 쉽지 않다.", "우리 아파트에 차가 점점 많아져서 이제는 차를 ( ) 곳이 별로 없다."], "lines_mn": ["Энэ байшин 40 жилийн өмнө ( ) байшин боловч одоо хүртэл бат бөх байна.", "Амралтаар гэр бүлтэйгээ аялах гэж байгаа ч төлөвлөгөө ( ) амаргүй байна.", "Манай орон сууцны хороололд машин улам олноор нэмэгдэж байгаа тул одоо машин ( ) газар бараг байхгүй."]}, {"n": 35, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g14", "groupFirst": true, "passage": null, "ko": "가: 메이 씨, 김밥 드세요. 아침에 ( ) 메이 씨도 주려고 많이 만들었어요.\n나: 정말 맛있겠어요. 잘 먹을게요.", "mn": "А: Мэй аа, кимбаб идээрэй. Өглөө ( ) Мэй-д ч өгөх гэж их хийсэн юм.\nБ: Үнэхээр амттай бололтой. Сайхан идэе.", "opts": [{"ko": "만드느니", "mn": "хийхээс (харьцуулалт)"}, {"ko": "만드는 한", "mn": "хийх хүрмээр"}, {"ko": "만드는 김에", "mn": "хийж байгаад"}, {"ko": "만들었더니", "mn": "хийсэн тэгээд"}], "correct": 2, "ans_ko": "만드는 김에", "exp": "«-는 김에» = аливаа зүйлийг хийж байгаад (бас өөр зүйлийг хамт) хийх. Кимбаб хийхдээ Мэй-д ч өгөхөөр их хийсэн."}, {"n": 36, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g14", "groupFirst": false, "passage": null, "ko": "가: 한국에서 일 년 동안 살았는데 아직도 한국 사람하고 대화하기 힘들어요.\n나: 그래도 흐엉 씨는 외국인( ) 한국말을 정말 잘 하는 편이에요.", "mn": "А: Солонгосод нэг жил амьдсан ч солонгосчуудтай ярилцах нь одоо хүртэл хэцүү байна.\nБ: Гэсэн ч Хыонг гадаад хүн ( ) солонгос хэлийг үнэхээр сайн мэддэг талд ордог.", "opts": [{"ko": "치고", "mn": "… гэхэд / -ыг бодвол"}, {"ko": "마저", "mn": "хүртэл (сүүлийн нэг)"}, {"ko": "조차", "mn": "ч гэсэн"}, {"ko": "이야말로", "mn": "яг л … нь"}], "correct": 0, "ans_ko": "치고", "exp": "«-치고» = … гэхэд / …-ыг бодвол. «외국인치고 한국말을 잘 한다» = гадаад хүн гэхэд солонгос хэл сайн."}, {"n": 37, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g15", "groupFirst": true, "passage": null, "ko": "다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу.", "opts": [{"ko": "한밤중에 갑자기 전화벨이 <u>울렸다<\/u>.", "mn": "Шөнө дунд гэнэт утасны хонх <u>дуугарсан<\/u>."}, {"ko": "민수 씨는 다른 사람들을 잘 <u>웃긴다<\/u>.", "mn": "Минсу бусдыг сайн <u>инээдэгдүүлдэг<\/u>."}, {"ko": "엄마가 배고픈 아기에게 우유를 <u>먹혔다<\/u>.", "mn": "Ээж өлссөн хүүхдэд сүү <u>идүүлсэн<\/u>."}, {"ko": "빨래가 쌓여 있어서 세탁기를 두 번 <u>돌렸다<\/u>.", "mn": "Угаах хувцас их хуримтлагдсан тул угаалгын машиныг хоёр удаа <u>ажиллуулсан<\/u>."}], "correct": 2, "ans_ko": "③ 먹혔다 → 먹였다", "exp": "«엄마가 아기에게 우유를 먹였다» (идүүлсэн) байх ёстой. «먹혔다» нь үйлдэгдэх хэлбэр (идэгдсэн) тул энд буруу."}, {"n": 38, "tag": "lang", "tagLabel": "Үг хэллэг · дүрэм", "group": "g15", "groupFirst": false, "passage": null, "ko": "다음 밑줄 친 부분이 틀린 것을 고르시오.", "mn": "Доогуур зурсан хэсгээс буруу хэсгийг сонгоно уу.", "opts": [{"ko": "나는 어렸을 때 매일 밖에서 늦게까지 <u>놀곤 한다<\/u>.", "mn": "Би багадаа өдөр бүр гадаа орой болтол <u>тоглодог байсан<\/u>."}, {"ko": "거짓말을 하다 보면 언젠가는 <u>들키는 법이다<\/u>.", "mn": "Худал ярьж байгаад л хэзээ нэгэн цагт <u>баригдах ёстой<\/u>."}, {"ko": "민수 씨 성격에 그 일을 <u>포기할 리가 없다<\/u>.", "mn": "Минсугийн зан чанараар тэр ажлаа <u>орхих боломжгүй<\/u>."}, {"ko": "처음에는 모든 일이 힘들지만 곧 <u>적응하기 마련이다<\/u>.", "mn": "Эхэндээ бүх зүйл хэцүү боловч удахгүй <u>дасах ёстой<\/u>."}], "correct": 0, "ans_ko": "① 놀곤 한다 → 놀곤 했다", "exp": "«어렸을 때» (багадаа) гэж өнгөрсөн үе заасан тул «놀곤 했다» (тоглодог байсан) байх ёстой. «놀곤 한다» нь одоо үе / ерөнхий үе."}, {"n": 39, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps4", "ko": "㉠에 가장 알맞은 것은?", "mn": "㉠-д хамгийн тохирох нь?", "opts": [{"ko": "도시에서 농촌으로의 이주가 더욱 늘어날 것이다.", "mn": "Хотоос хөдөө рүү нүүх хүмүүс улам нэмэгдэх болно."}, {"ko": "주말 농장의 인기는 한동안 계속될 것으로 보인다.", "mn": "Амралтын өдрийн фермийн алдар нэр хэсэг хугацаанд үргэлжлэх бололтой."}, {"ko": "키운 농작물을 시중에 파는 사람들이 많아지고 있다.", "mn": "Ургуулсан ургацаа зах зээлд худалдах хүмүүс олширч байна."}, {"ko": "주말 농장을 활성화할 획기적인 정책이 필요하다.", "mn": "Амралтын өдрийн фермийг идэвхжүүлэх шинэлэг бодлого хэрэгтэй."}], "correct": 1, "ans_ko": "주말 농장의 인기는 한동안 계속될 것으로 보인다.", "exp": "Өөрөө ургуулсан ургацаа идэх баяр, байгальд ойртох боломж → хүмүүсийн сонирхол үргэлжилнэ гэсэн дүгнэлт."}, {"n": 40, "tag": "read", "tagLabel": "Уншиж ойлгох", "group": null, "groupFirst": false, "passage": "ps4", "ko": "위 글의 제목으로 가장 알맞은 것은?", "mn": "Дээрх зүйлийн гарчигт хамгийн тохирох нь?", "opts": [{"ko": "대도시를 떠나 농촌으로 이주하는 사람들", "mn": "Том хотоос гарч хөдөө рүү нүүж буй хүмүүс"}, {"ko": "빠른 시간 안에 키울 수 있는 농작물 소개", "mn": "Богино хугацаанд ургуулж болох ургамлын танилцуулга"}, {"ko": "도시 사람들에게 인기를 끌고 있는 주말 농장", "mn": "Хотын хүмүүсийн дунд алдартай болж буй амралтын өдрийн ферм"}, {"ko": "주말 농장에서 쉽게 농사짓는 방법", "mn": "Амралтын өдрийн фермд хялбар тариалан эрхлэх арга"}], "correct": 2, "ans_ko": "도시 사람들에게 인기를 끌고 있는 주말 농장", "exp": "Эхний өгүүлбэр «хотод тариалан эрхэлдэг хүмүүс нэмэгдэж байна» ба гол сэдэв нь «주말 농장» (амралтын өдрийн ферм)."}, {"n": 41, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g16", "groupFirst": true, "passage": null, "ko": "다음 중 한국을 대표하는 꽃의 이름은?", "mn": "Дараахаас Солонгосыг төлөөлдөг цэцгийн нэр аль вэ?", "opts": [{"ko": "벚꽃", "mn": "интоорын цэцэг"}, {"ko": "장미", "mn": "сарнай"}, {"ko": "개나리", "mn": "алтан бут"}, {"ko": "무궁화", "mn": "мугунхва (үндэсний цэцэг)"}], "correct": 3, "ans_ko": "무궁화", "exp": "무궁화 (мугунхва) нь Солонгосын үндэсний цэцэг."}, {"n": 42, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g16", "groupFirst": false, "passage": null, "ko": "태어나서 60번째 맞이하는 생일은?", "mn": "Төрснөөс хойш 60 дахь төрсөн өдрийг юу гэдэг вэ?", "opts": [{"ko": "백일", "mn": "100 дахь өдөр"}, {"ko": "환갑", "mn": "60 насны төрсөн өдөр"}, {"ko": "돌", "mn": "нэг насны төрсөн өдөр"}, {"ko": "칠순", "mn": "дал 70 насны төрсөн өдөр"}], "correct": 1, "ans_ko": "환갑", "exp": "60 дахь төрсөн өдрийг «환갑» (хвангаб) гэдэг. 칠순 нь 70 нас."}, {"n": 43, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g16", "groupFirst": false, "passage": null, "ko": "다음 중 신라의 수도는?", "mn": "Дараахаас Силла улсын нийслэл аль вэ?", "opts": [{"ko": "서울", "mn": "Сөүл"}, {"ko": "광주", "mn": "Кванжу"}, {"ko": "경주", "mn": "Кёнжу"}, {"ko": "부산", "mn": "Пусан"}], "correct": 2, "ans_ko": "경주", "exp": "Силла улсын нийслэл нь Кёнжу (경주)."}, {"n": 44, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g17", "groupFirst": true, "passage": null, "ko": "다음 중 한국에서 직장 생활을 할 때 행동으로 잘못된 것은?", "mn": "Дараахаас Солонгосод ажлын байранд ажиллах үед буруу үйлдэл аль вэ?", "opts": [{"ko": "켈리 씨는 상사와 마주치면 먼저 인사를 한다.", "mn": "Келли даргатай тааралдвал эхлээд мэндэлдэг."}, {"ko": "메이 씨는 상사인 김민수 씨를 부를 때 ‘김 씨’라고 부른다.", "mn": "Мэй дарга Ким Минсуг дуудахдаа «Ким гуай» гэж дууддаг."}, {"ko": "하산 씨는 퇴근할 때 “먼저 퇴근하겠습니다.”하고 인사를 한다.", "mn": "Хасан ажлаа тарахад «Би түрүүнд явъя» гэж мэндэлдэг."}, {"ko": "쿤 씨는 회사 내에서 이름을 부르기보다는 직함을 호칭으로 사용한다.", "mn": "Күн компани дотор нэрээр нь дуудахаас илүү албан тушаалаар нь дууддаг."}], "correct": 1, "ans_ko": "② ‘김 씨’라고 부른다", "exp": "Солонгосод даргыг «김 씨» гэж дуудах нь хүндэтгэлгүй. «김 부장님, 김 과장님» гэх мэт албан тушаалаар нь дуудна."}, {"n": 45, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g17", "groupFirst": false, "passage": null, "ko": "한국의 교육 제도에 대한 설명으로 맞는 것은?", "mn": "Солонгосын боловсролын системийн талаарх зөв тайлбар аль вэ?", "opts": [{"ko": "1월에 새 학년이 시작된다.", "mn": "Шинэ хичээлийн жил 1 сард эхэлдэг."}, {"ko": "초등학교만 의무 교육에 해당한다.", "mn": "Зөвхөн бага сургууль нь заавал суралцах боловсролд хамаарна."}, {"ko": "한 학년이 네 개의 학기로 되어 있다.", "mn": "Нэг хичээлийн жил дөрвөн семестртэй."}, {"ko": "학기 사이에 여름 방학과 겨울 방학이 있다.", "mn": "Семестрүүдийн хооронд зуны болон өвлийн амралт байдаг."}], "correct": 3, "ans_ko": "학기 사이에 여름 방학과 겨울 방학이 있다.", "exp": "Хичээлийн жил 3-р сард эхэлдэг, заавал суралцах нь бага + дунд сургууль, жил 2 семестртэй, зуны болон өвлийн амралт байдаг."}, {"n": 46, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g17", "groupFirst": false, "passage": null, "ko": "다음 중 대한민국 헌법을 제정, 공포한 것을 기념하여 정한 국경일은?", "mn": "Дараахаас БНСУ-ын Үндсэн хуулийг боловсруулж батлан зарласныг дурсан тэмдэглэхээр тогтоосон үндэсний баяр аль вэ?", "opts": [{"ko": "삼일절", "mn": "Гуравдугаар сарын 1-ний өдөр (3/1)"}, {"ko": "제헌절", "mn": "Үндсэн хуулийн өдөр (7/17)"}, {"ko": "광복절", "mn": "Чөлөөлөгдсөн өдөр (8/15)"}, {"ko": "개천절", "mn": "Үндэстэн байгуулсан өдөр (10/3)"}], "correct": 1, "ans_ko": "제헌절", "exp": "1948 оны 7 сарын 17-нд Үндсэн хуулийг батлан зарласныг дурсан «제헌절» (7/17) гэж тогтоосон."}, {"n": 47, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g18", "groupFirst": true, "passage": "ps5", "ko": "아래의 글의 내용과 같은 것은?", "mn": "Доорх зүйлийн агуулгатай ижил нь аль вэ?", "opts": [{"ko": "한글 외의 다른 문자들도 창제 날짜가 밝혀져 있다.", "mn": "Хангылаас бусад бичгийн зохиогдсон огноо ч мэдэгддэг."}, {"ko": "훈민정음은 너무 어려워서 쉽게 배울 수 없었다.", "mn": "Хүнминжонъым хэт хэцүү байсан тул амархан сурч чадахгүй байсан."}, {"ko": "‘ㄱ,ㄴ,ㄷ’은 하늘, 땅, 사람의 모양대로 만든 글자이다.", "mn": "«ㄱ, ㄴ, ㄷ» нь тэнгэр, газар, хүний хэлбэрээр хийсэн үсэг."}, {"ko": "한글은 배우기 쉬워 누구나 쉽게 사용할 수 있었다.", "mn": "Хангыл сурахад хялбар тул хэн ч амархан ашиглаж чаддаг байсан."}], "correct": 3, "ans_ko": "한글은 배우기 쉬워 누구나 쉽게 사용할 수 있었다.", "exp": "«Хангыл нь сурахад хялбар тул энгийн ард түмэн ч шууд ашиглаж чаддаг байсан» гэж бичсэн. ③ буруу: гийгүүлэгч нь дуудлагын эрхтэн, эгшиг нь тэнгэр, газар, хүний дүрсийг дуурайсан."}, {"n": 48, "tag": "culture", "tagLabel": "Солонгос соёл", "group": "g18", "groupFirst": false, "passage": "ps6", "ko": "아래의 글의 내용과 같은 것은?", "mn": "Доорх зүйлийн агуулгатай ижил нь аль вэ?", "opts": [{"ko": "한국 음식은 비교적 단순한 편으로, 저장 음식이 대부분이다.", "mn": "Солонгос хоол харьцангуй энгийн бөгөөд ихэнх нь хадгалдаг хоол."}, {"ko": "한국 음식의 재료로 가장 많이 쓰이는 것은 채소류이다.", "mn": "Солонгос хоолны хамгийн их хэрэглэдэг орц нь ногоо."}, {"ko": "음식의 조리법이나 재료는 주변 환경이나 지역적 특성과 관련이 있다.", "mn": "Хоол бэлтгэх арга, орц нь эргэн тойрны байгаль орчин, бүс нутгийн онцлогтой холбоотой."}, {"ko": "한국 음식은 거의 매운 음식이 많으며, 이는 어느 지역이든 마찬가지이다.", "mn": "Солонгос хоол бараг бүхэн халуун ногоотой бөгөөд аль ч бүс нутагт адил."}], "correct": 2, "ans_ko": "음식의 조리법이나 재료는 주변 환경이나 지역적 특성과 관련이 있다.", "exp": "Сүүлийн өгүүлбэр «байгаль орчин, бүс нутгаас хамааран түүний онцлогт тохирсон олон янзын орц хэрэглэгддэг» гэж дүгнэсэн."}], "short": [{"n": 1, "tagLabel": "Бичих даалгавар · 1.5 оноо", "ko": "가: 흐엉 씨는 고향에 계신 부모님께 자주 연락 드려요?\n나: 아니요, 요즘은 너무 바빠서 전화 한 통 못 드렸어요.\n가: 아무리 ( ) 연락 한 번 드리세요. 흐엉 씨 소식을 얼마나 기다리시겠어요.", "mn": "А: Хыонг аа, нутгийн аав ээждээ байнга холбогддог уу?\nБ: Үгүй ээ, сүүлийн үед хэт завгүй байгаа болохоор нэг ч удаа утасдаж чадсангүй.\nА: Хичнээн ( ) ч гэсэн нэг удаа холбогдоорой. Хыонгийн мэдээг хэр их хүлээж байгаа бол.", "ans": "바빠도 (바쁘더라도 / 바쁠지라도)", "ans_mn": "завгүй байсан ч", "exp": "«아무리» + «-아/어도» = хичнээн … ч гэсэн. «아무리 바빠도 연락 한 번 드리세요» = хичнээн завгүй байсан ч нэг удаа холбогдоорой.", "accept": ["바빠도", "바쁘더라도", "바쁠지라도"]}, {"n": 2, "tagLabel": "Бичих даалгавар · 1.5 оноо", "ko": "가: 비가 꽤 많이 오네요.\n나: 오늘 아침부터 날씨가 꽤 흐리더라고요. 우산 안 가져왔어요?\n가: 안 가져왔어요. 이렇게 비가 많이 ( ).", "mn": "А: Бороо нэлээд их орж байна.\nБ: Өнөө өглөөнөөс цаг агаар нэлээд үүлэрхэж байсан. Шүхэр авч ирээгүй юу?\nА: Аваагүй. Ийм их бороо ( ).", "ans": "올 줄 몰랐어요 (올 거라고 생각 못 했어요)", "ans_mn": "ийм их бороо орох болно гэдгийг мэдээгүй", "exp": "«-(으)ㄹ 줄 몰랐어요» = … болно гэдгийг мэдээгүй байсан. «이렇게 비가 많이 올 줄 몰랐어요» гэж бичих нь 가장 자연스럽습니다.", "accept": ["올 줄 몰랐어요", "올거라고 생각 못 했어요", "올 줄 몰랐습니다", "올거라고 생각 못했어요"]}], "oral": [{"n": 1, "tagLabel": "Аман даалгавар · 5 оноо", "ko": "위의 글을 소리 내어 읽어 보세요.", "mn": "Дээрх зүйлийг чанга уншина уу.", "tip_ko": "지문을 또박또박, 문장 끝에서 잠깐 쉬며 읽습니다.", "tip_mn": "Өгүүлбэрийн төгсгөлд бага зэрэг амсхийж, тодорхой чанга уншина. «이사했습니다, 깨끗하고, 가까워서, 있습니다, 것입니다» гэсэн үгсийг тодхон хэлнэ.", "ans_ko": "", "ans_mn": ""}, {"n": 2, "tagLabel": "Аман даалгавар · 5 оноо", "ko": "민수 씨는 언제 이사했습니까? 새 집은 어떻습니까?", "mn": "Минсу хэзээ нүүсэн бэ? Шинэ гэр нь ямар вэ?", "tip_ko": "언제(시간) + 어떻습니까(형용사) 둘 다 대답합니다.", "tip_mn": "«хэзээ» + «ямар вэ» гэсэн хоёр асуултанд хоёуланд нь хариулна. «-았/었습니다» өнгөрсөн үеийг мартуузай.", "ans_ko": "민수 씨는 일주일 전에 이사했습니다. 새 집은 깨끗하고 방이 큽니다. 그리고 회사와 가까워서 좋습니다.", "ans_mn": "Минсу долоо хоногийн өмнө нүүсэн. Шинэ гэр нь цэвэрхэн, өрөө нь том. Мөн компанитай ойрхон болохоор сайн."}, {"n": 3, "tagLabel": "Аман даалгавар · 5 оноо", "ko": "○○ 씨 집은 어떻습니까? 집 옆에는 무엇이 있습니까?", "mn": "○○-ийн гэр ямар вэ? Гэрийн хажууд юу байдаг вэ?", "tip_ko": "○○에는 본인 이름을 넣습니다. 집의 특징 1~2개 + 옆에 있는 것 1개.", "tip_mn": "○○-нд өөрийн нэрээ тавина. Гэрийнхээ 1–2 онцлог + хажууд байгаа зүйлийг хэлнэ.", "ans_ko": "제 집은 깨끗하고 조용합니다. 그리고 지하철역과 가까워서 편리합니다. 집 옆에는 공원이 있습니다. 그래서 주말마다 공원에서 산책합니다.", "ans_mn": "Манай гэр цэвэрхэн, нам гүм. Мөн метроны буудалтай ойрхон болохоор тохьтой. Гэрийн хажууд цэцэрлэгт хүрээлэн байдаг. Тиймээс амралтын өдөр бүр цэцэрлэгт хүрээлэнд зугаалдаг."}, {"n": 4, "tagLabel": "Аман даалгавар · 5 оноо", "ko": "한국의 교육 제도와 ○○ 씨 고향의 교육 제도는 어떤 점이 다르고, 어떤 점이 비슷합니까?", "mn": "Солонгосын боловсролын систем ба ○○-ийн нутгийн боловсролын систем юугаараа ялгаатай, юугаараа төстэй вэ?", "tip_ko": "다른 점 → 비슷한 점 순서로, «하지만 / 그리고 / 비슷합니다»를 사용합니다.", "tip_mn": "Эхлээд ялгааг, дараа нь төстэй талыг «하지만» (гэвч), «그리고» (мөн), «비슷합니다» (төстэй) гэж холбож хэлнэ.", "ans_ko": "한국은 3월에 새 학년이 시작하지만 몽골은 9월에 시작합니다. 한국은 초등학교 6년, 중학교 3년, 고등학교 3년으로 되어 있고 몽골도 비슷합니다. 그리고 두 나라 모두 중학교까지 의무 교육입니다. 다른 점은 한국에는 여름 방학과 겨울 방학이 있고, 몽골은 여름 방학이 길다는 것입니다.", "ans_mn": "Солонгосод шинэ хичээлийн жил 3-р сард эхэлдэг бол Монголд 9-р сард эхэлдэг. Солонгосод бага сургууль 6 жил, дунд сургууль 3 жил, ахлах сургууль 3 жил байдаг бөгөөд Монгол ч үүнтэй төстэй. Хоёр улсад дунд сургууль хүртэл заавал суралцдаг. Ялгаа нь Солонгосод зуны болон өвлийн амралт байдаг бол Монголд зуны амралт урт байдаг."}, {"n": 5, "tagLabel": "Аман даалгавар · 5 оноо", "ko": "1) 한국인의 ‘빨리빨리’ 문화가 무엇인지 설명해 보시고, 직접 겪어 본 경험이 있으면 말씀해 보세요.\n2) 한국 사회나 한국 경제의 발전에 ‘빨리빨리’ 문화가 어떤 영향을 주었다고 생각합니까?", "mn": "1) Солонгосчуудын «хурдны» (빨리빨리) соёл гэж юу болохыг тайлбарлаж, өөрөө туулж үзсэн бол ярина уу.\n2) Солонгосын нийгэм, эдийн засгийн хөгжилд «хурдны» соёл ямар нөлөө үзүүлсэн гэж та бодож байна вэ?", "tip_ko": "의견 → 이유 → 예(경험) 순서로 말합니다.", "tip_mn": "Санаа → шалтгаан → жишээ (туршлага) гэсэн дарааллаар хэлнэ. 2) нь «좋은 영향» + «문제점» хоёуланг нь дурдаж болно.", "ans_ko": "1) 한국의 ‘빨리빨리’ 문화는 일을 빠르게 처리하려는 습관입니다. 예를 들어 식당에서 음식이 빨리 나오고, 지하철이나 버스에서도 빨리 내립니다. 저도 카페에서 커피가 아주 빨리 나와서 놀랐던 경험이 있습니다. 처음에는 좀 부담스러웠지만 지금은 익숙해졌습니다.\n2) ‘빨리빨리’ 문화는 한국 경제 발전에 좋은 영향을 주었다고 생각합니다. 일을 빨리 끝내기 때문에 생산성이 높아지고, 변화에 빨리 적응할 수 있습니다. 하지만 너무 급하게 하다 보면 실수가 생기고 스트레스가 많아지는 문제도 있습니다.", "ans_mn": "1) Солонгосын «хурдны» соёл гэдэг нь ажлыг хурдан шуурхай шийдвэрлэх дадал юм. Жишээлбэл, хоолны газар хоол хурдан гардаг, метро, автобуснаас ч хурдан буудаг. Би кафеид кофе маш хурдан гарч ирсэнд гайхсан. Эхэндээ бага зэрэг сэтгэлд нийцэхгүй байсан боловч одоо дассан.\n2) «Хурдны» соёл Солонгосын эдийн засгийн хөгжилд сайн нөлөө үзүүлсэн гэж би боддог. Ажлыг хурдан дуусгадаг тул бүтээмж нэмэгдэж, өөрчлөлтөд хурдан дасан зохицдог. Гэвч хэт яарахдаа алдаа гарч, стресс ихсэх асуудал ч бий."}], "oralPassage": {"ko": "민수 씨는 일주일 전에 새 집으로 이사했습니다. 새 집은 깨끗하고 방이 큽니다. 회사와 가까워서 좋습니다. 공원도 옆에 있습니다. 자주 공원에 가서 운동할 것입니다.", "mn": "Минсу долоо хоногийн өмнө шинэ гэртээ нүүсэн. Шинэ гэр нь цэвэрхэн, өрөө нь том. Компанитай ойрхон болохоор сайн. Гэрийн хажууд цэцэрлэгт хүрээлэн ч байдаг. Тэр байнга цэцэрлэгт хүрээлэнд очиж дасгал хийх болно."}, "oralHelp": [["다시 한 번 천천히 말씀해 주시겠어요?", "дахин нэг удаа дахин удаашруулан хэлж өгөхгүй юу?", "та-щи хан бон чон-чон-хи маль-ссым-хэ чу-щи-гэт-со-ё?"], ["죄송하지만, 잘 이해하지 못했습니다.", "уучлаарай, би сайн ойлгосонгүй.", "чуэ-сон-ха-щи-ман, чаль и-хэ-ха-щи мо-тэт-ссым-ни-да"], ["조금 더 쉽게 말씀해 주시겠어요?", "бага зэрэг илүү хялбар хэлж өгөхгүй юу?", "чо-гым то щи-пкэ маль-ссым-хэ чу-щи-гэт-со-ё?"], ["잠깐 생각할 시간을 주시겠어요?", "бага зэрэг бодох цаг өгөхгүй юу?", "чам-ккан сэн-гак-халь щи-ган-ыль чу-щи-гэт-со-ё?"], ["네, 알겠습니다. 제 생각은 이렇습니다.", "тийм ээ, ойлголоо. Миний бодол ийм байна.", "нэ, аль-гэт-ссым-ни-да. чэ сэн-гаг-ын и-ро-тссым-ни-да"], ["그 질문은 잘 모르겠지만, 제 생각에는 …", "тэр асуултыг сайн мэдэхгүй ч, миний бодлоор …", "кы чиль-мун-ын чаль мо-ры-гэт-чи-ман, чэ сэн-гаг-э-нын …"]], "cheatGrammar": [["-(으)ㄹ 것 같아요", "… бололтой / … юм шиг байна", "날씨가 흐려요. 곧 비가 올 것 같아요."], ["-(으)ㄴ 지", "… болсны (хугацаа)", "한국에 온 지 반년이 되었습니다."], ["-게 되다", "… болсон / болжээ (өөрчлөлт)", "이제는 매운 음식을 잘 먹게 됐어요."], ["-는 김에", "… хийж байгаад (хамт)", "아침에 만드는 김에 많이 만들었어요."], ["-치고", "… гэхэд / -ыг бодвол", "외국인치고 한국말을 잘 해요."], ["-느라고", "… хийж байгаад / -снаас", "영화를 보느라고 전화기를 꺼 놓았어요."], ["-곤 했다", "байнга …даг байсан", "어렸을 때 매일 놀곤 했어요."], ["-(으)ㄹ 줄 몰랐어요", "… болно гэдгийг мэдээгүй", "비가 이렇게 많이 올 줄 몰랐어요."], ["아무리 -아/어도", "хичнээн … ч гэсэн", "아무리 바빠도 연락하세요."], ["-(으)ㄹ 리가 없다", "… байх боломжгүй", "그 일을 포기할 리가 없어요."], ["-기 마련이다 / -는 법이다", "… нь зайлшгүй / жам ёс", "곧 적응하기 마련이다."], ["-는 바람에", "…-сны улмаас (сөрөг үр дагавар)", "태풍이 오는 바람에 비행기가 늦어요."], ["-자마자", "… ормогц / тэр даруй", "집에 들어가자마자 잤어요."], ["-아/어 놓다", "урьдчилан …чихсан", "일주일 전에 예매해 놓았어요."], ["-(으)ㄹ까요?", "хамтдаа … уу? (санал)", "함께 식사를 할까요?"], ["-더라고요", "сонссон/харсан зүйлээ сануулах", "날씨가 꽤 흐리더라고요."]], "cheatCulture": [["무궁화", "мугунхва — Солонгосын үндэсний цэцэг"], ["환갑", "60 дахь төрсөн өдөр (백일 100 хоног, 돌 1 нас, 칠순 70 нас)"], ["경주", "Силла улсын нийслэл"], ["제헌절 (7/17)", "Үндсэн хуулийг батлан зарласныг тэмдэглэх үндэсний баяр (삼일절 3/1, 광복절 8/15, 개천절 10/3)"], ["한글 / 훈민정음", "1443 он, Сэжон хаан; гийгүүлэгч = дуудлагын эрхтэн, эгшиг = тэнгэр·газар·хүн"], ["교육 제도", "3 сард шинэ жил, 6-3-3, жил 2 семестр, зуны/өвлийн амралт, заавал суралцах нь бага+дунд"], ["직장 예절", "даргыг албан тушаалаар нь дуудах (김 부장님), 먼저 인사, «먼저 퇴근하겠습니다»"], ["주말 농장", "хотын хүмүүс амралтын өдөр тариалан эрхлэх ферм — салат навч, хулуу, халуун чинжүү"]]};</script>
+<script>
+(function () {
+  'use strict';
+  var D = DATA;
+  var $ = function (s, el) { return (el || document).querySelector(s); };
+  var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fmt(s) {
+    return esc(s).replace(/\n/g, '<br>').replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>');
+  }
+  function norm(t) {
+    return String(t || '').replace(/\s+/g, '').replace(/[.,!?~'"“”‘’()\[\]{}·…\-]/g, '').toLowerCase();
+  }
+
+  var KEY = 'kiip55_v1';
+  function fresh() { return { tab: 'all', ans: {}, short: {}, oral: {}, gstep: 0 }; }
+  var S = fresh();
+  try {
+    var raw = sessionStorage.getItem(KEY);
+    if (raw) {
+      var o = JSON.parse(raw);
+      if (o && typeof o === 'object') S = Object.assign(fresh(), o);
+    }
+  } catch (e) {}
+  function save() { try { sessionStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  var qMap = {};
+  D.questions.forEach(function (q) { qMap[q.n] = q; });
+
+  var STAGES = [
+    { n: 0, short: 'Суурь', range: '0–2', desc: '0-р шатны суурь хичээл' },
+    { n: 1, short: 'Анхан 1', range: '3–20', desc: 'Анхан 1 · 100 цаг' },
+    { n: 2, short: 'Анхан 2', range: '21–40', desc: 'Анхан 2 · 100 цаг' },
+    { n: 3, short: 'Дунд 1', range: '41–60', desc: 'Дунд 1 · 100 цаг' },
+    { n: 4, short: 'Дунд 2', range: '61–80', desc: 'Дунд 2 · 100 цаг' },
+    { n: 5, short: 'Нийгмийн ойлголт', range: '81–100', desc: 'Нийгмийн ойлголт · 50 цаг' }
+  ];
+
+  /* ---------------- MCQ ---------- */
+  function instrHtml(g) {
+    return '<div class="instr"><span class="ko">' + fmt(g.ko) + '</span><span class="mn">' + fmt(g.mn) + '</span></div>';
+  }
+  function exHtml(ex) {
+    var h = '<div class="ex"><div class="ex-l">Жишээ &lt;보기&gt;</div>';
+    if (ex.img) h += '<img class="eximg" src="' + ex.img + '" alt="жишээ зураг">';
+    if (ex.lines_ko) h += ex.lines_ko.map(function (l) { return '<div class="ex-ko">' + fmt(l) + '</div>'; }).join('');
+    else if (ex.ko) h += '<div class="ex-ko">' + fmt(ex.ko) + '</div>';
+    if (ex.lines_mn) h += ex.lines_mn.map(function (l) { return '<div class="ex-mn">' + fmt(l) + '</div>'; }).join('');
+    else if (ex.mn) h += '<div class="ex-mn">' + fmt(ex.mn) + '</div>';
+    h += '<div class="ex-opts">' + ex.opts.map(function (o, i) {
+      var ok = i === ex.correctIdx;
+      return '<span class="exo' + (ok ? ' ok' : '') + '">' + (i + 1) + '. ' + esc(o.ko) + '<em>' + esc(o.mn) + '</em>' + (ok ? ' ✓' : '') + '</span>';
+    }).join('') + '</div></div>';
+    return h;
+  }
+  function psHtml(p) {
+    return '<div class="ps"><div class="ps-l">Эх бичвэр</div><div class="ko">' + fmt(p.ko) + '</div><div class="mn">' + fmt(p.mn) + '</div></div>';
+  }
+  function linesHtml(q) {
+    var ko = q.lines_ko.map(function (l) { return '<div class="ln ko">' + fmt(l) + '</div>'; }).join('');
+    var mn = q.lines_mn.map(function (l) { return '<div class="ln">' + fmt(l) + '</div>'; }).join('');
+    return '<div class="ps ps-lines">' + ko + '<div class="mnlines">' + mn + '</div></div>';
+  }
+  function qCardHtml(q) {
+    var h = '<article class="q" id="q' + q.n + '" data-q="' + q.n + '">';
+    h += '<div class="qhead"><span class="qnum">' + String(q.n).padStart(2, '0') + '</span><span class="qtag">' + esc(q.tagLabel) + '</span><span class="qstate"></span></div>';
+    if (q.group && q.groupFirst) {
+      var g = D.groups[q.group];
+      if (g) {
+        if (q.ko !== g.ko) h += instrHtml(g);
+        if (g.ex) h += exHtml(g.ex);
+      }
+    }
+    if (q.passage) h += psHtml(D.passages[q.passage]);
+    h += '<div class="qko">' + fmt(q.ko) + '</div><div class="qmn">' + fmt(q.mn) + '</div>';
+    if (q.lines_ko) h += linesHtml(q);
+    if (q.img) h += '<img class="qimg" src="' + q.img + '" alt="' + esc(q.imgAlt || '') + '">';
+    h += '<div class="opts">' + q.opts.map(function (o, i) {
+      return '<button type="button" class="opt" data-opt="' + i + '"><span class="n">' + (i + 1) + '</span><span class="tx"><span class="ko">' + fmt(o.ko) + '</span><span class="mn">' + fmt(o.mn) + '</span></span><span class="tag"></span></button>';
+    }).join('') + '</div>';
+    h += '<div class="res-slot"></div></article>';
+    return h;
+  }
+  function applyAnswer(n, idx) {
+    var q = qMap[n], card = $('#q' + n);
+    if (!q || !card) return;
+    card.classList.add('done');
+    $$('.opt', card).forEach(function (b, i) {
+      b.disabled = true;
+      var tg = $('.tag', b);
+      if (i === q.correct) { b.classList.add('correct'); tg.textContent = 'Зөв'; }
+      else if (i === idx) { b.classList.add('wrong'); tg.textContent = 'Буруу'; }
+    });
+    var ok = idx === q.correct;
+    var st = $('.qstate', card);
+    st.textContent = ok ? 'Зөв ✓' : 'Буруу ✕';
+    st.className = 'qstate ' + (ok ? 'ok' : 'bad');
+    $('.res-slot', card).innerHTML =
+      '<div class="res ' + (ok ? 'ok' : 'bad') + '">' +
+      '<div class="res-top">' + (ok ? 'Зөв хариулт' : 'Буруу хариулт') +
+      ' <span class="ans">· ' + (ok ? '' : 'Зөв хариу: ') + fmt(q.ans_ko) + '</span></div>' +
+      '<div class="exp"><div class="exp-l">Тайлбар</div><p>' + fmt(q.exp) + '</p></div></div>';
+  }
+
+  /* ---------------- short answer ---------- */
+  function shortCardHtml(s) {
+    var h = '<article class="q" id="s' + s.n + '" data-s="' + s.n + '">';
+    h += '<div class="qhead"><span class="qnum">Бичих ' + s.n + '</span><span class="qtag">' + esc(s.tagLabel) + '</span><span class="qstate"></span></div>';
+    h += '<div class="ps ps-lines">' + s.ko.split('\n').map(function (l) { return '<div class="ln ko">' + fmt(l) + '</div>'; }).join('');
+    h += '<div class="mnlines">' + s.mn.split('\n').map(function (l) { return '<div class="ln">' + fmt(l) + '</div>'; }).join('') + '</div></div>';
+    h += '<input class="sa-input" type="text" lang="ko" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Хариултаа солонгосоор бичнэ үү" aria-label="Бичих даалгаврын хариулт">';
+    h += '<button type="button" class="btn-key sa-reveal">Хариу харах</button>';
+    h += '<div class="sa-slot"></div></article>';
+    return h;
+  }
+  function renderShort(n) {
+    var s = null;
+    D.short.forEach(function (x) { if (x.n === n) s = x; });
+    var card = $('#s' + n);
+    if (!s || !card) return;
+    var r = S.short[n] || {};
+    var slot = $('.sa-slot', card), btn = $('.sa-reveal', card), input = $('.sa-input', card), st = $('.qstate', card);
+    if (!r.revealed) {
+      slot.innerHTML = '';
+      btn.style.display = '';
+      input.disabled = false;
+      st.textContent = ''; st.className = 'qstate';
+      return;
+    }
+    btn.style.display = 'none';
+    input.disabled = true;
+    var typed = norm(input.value);
+    var matched = typed.length > 0 && s.accept.some(function (a) { return norm(a) === typed; });
+    var msg;
+    if (matched) msg = 'Таны бичсэн хариу загвар хариутай таарч байна.';
+    else if (typed.length > 0) msg = 'Таны бичсэн хариу загвар хариутай шууд таарахгүй байна. Доорх загвартай харьцуулаад өөрөө үнэлээрэй.';
+    else msg = 'Загвар хариуг уншиж, өөрийн хариутай харьцуулан үнэлээрэй.';
+    var self = r.self;
+    slot.innerHTML =
+      '<div class="model"><div class="model-l">Загвар хариу</div><div class="ko">' + esc(s.ans) + '</div><div class="mn">' + esc(s.ans_mn) + '</div></div>' +
+      '<div class="exp"><div class="exp-l">Тайлбар</div><p>' + fmt(s.exp) + '</p></div>' +
+      '<div class="sa-typed">' + msg + (input.value.trim() ? '<br>Таны хариу: <b>' + esc(input.value) + '</b>' : '') + '</div>' +
+      '<div class="self-row"><span class="lbl">Өөрийн хариу:</span>' +
+      '<button type="button" class="chip' + (self === true ? ' on-ok' : '') + '" data-self="1">Зөв бичсэн</button>' +
+      '<button type="button" class="chip' + (self === false ? ' on-bad' : '') + '" data-self="0">Буруу бичсэн</button></div>';
+    if (self === true) { st.textContent = 'Зөв ✓'; st.className = 'qstate ok'; }
+    else if (self === false) { st.textContent = 'Буруу ✕'; st.className = 'qstate bad'; }
+    else { st.textContent = ''; st.className = 'qstate'; }
+  }
+  function revealShort(n) {
+    var s = null;
+    D.short.forEach(function (x) { if (x.n === n) s = x; });
+    var r = S.short[n] || (S.short[n] = {});
+    if (r.revealed) return;
+    r.revealed = true;
+    var input = $('#s' + n + ' .sa-input');
+    if (input) r.text = input.value;
+    if (r.self === undefined) {
+      var typed = norm(r.text || '');
+      if (typed && s && s.accept.some(function (a) { return norm(a) === typed; })) r.self = true;
+    }
+    save();
+    renderShort(n);
+    updateScore();
+  }
+
+  /* ---------------- oral ---------- */
+  function oralCardHtml(o) {
+    var h = '<article class="q" id="o' + o.n + '" data-o="' + o.n + '">';
+    h += '<div class="qhead"><span class="qnum">Аман ' + o.n + '</span><span class="qtag">' + esc(o.tagLabel) + '</span><span class="qstate"></span></div>';
+    h += '<div class="qko">' + fmt(o.ko) + '</div><div class="qmn">' + fmt(o.mn) + '</div>';
+    h += '<button type="button" class="btn-key alt oral-toggle">Хариу ба зөвлөгөө харах</button>';
+    h += '<div class="oral-slot"></div></article>';
+    return h;
+  }
+  function renderOral(n) {
+    var o = null;
+    D.oral.forEach(function (x) { if (x.n === n) o = x; });
+    var card = $('#o' + n);
+    if (!o || !card) return;
+    var r = S.oral[n] || {};
+    var btn = $('.oral-toggle', card), slot = $('.oral-slot', card), st = $('.qstate', card);
+    if (!r.open) {
+      slot.innerHTML = '';
+      btn.textContent = 'Хариу ба зөвлөгөө харах';
+    } else {
+      btn.textContent = 'Хаах';
+      var h = '<div class="oral-a">';
+      if (o.ans_ko) {
+        h += '<div class="model"><div class="model-l">Загвар хариу</div><div class="ko">' + fmt(o.ans_ko) + '</div><div class="mn">' + esc(o.ans_mn) + '</div></div>';
+      }
+      h += '<div class="tip"><div class="tip-l">Зөвлөгөө</div><p>' + esc(o.tip_mn) + '</p><p>' + esc(o.tip_ko) + '</p></div>';
+      h += '<div class="score-row"><span class="lbl">Өөрийн оноо:</span><div class="score-chips">' +
+        [0, 1, 2, 3, 4, 5].map(function (k) {
+          return '<button type="button" class="schip' + (r.score === k ? ' on' : '') + '" data-score="' + k + '">' + k + '</button>';
+        }).join('') + '</div></div></div>';
+      slot.innerHTML = h;
+    }
+    if (typeof r.score === 'number') { st.textContent = r.score + ' / 5'; st.className = 'qstate'; }
+    else { st.textContent = ''; st.className = 'qstate'; }
+  }
+
+  function oralListHtml() {
+    var p = D.oralPassage;
+    var h = '<div class="notice">※ Аман шалгалт 3 онооноос доогуур бол бичгийн оноотой хамаарахгүй <b>0-р шат</b>! Аман 1 даалгавар = 5 оноо (бичгийн 3.3 даалгавартай тэнцэнэ).</div>';
+    h += '<article class="q"><div class="qhead"><span class="qnum">Эх бичвэр</span><span class="qtag">Аман шалгалтын 1–5 даалгаварт ашиглана</span></div>';
+    h += '<div class="ps" style="margin:0"><div class="ko">' + fmt(p.ko) + '</div><div class="mn">' + fmt(p.mn) + '</div></div>';
+    h += '<button type="button" class="btn-key alt" data-lb="paper2.jpg" data-cap="Аман шалгалт · хуудас 13 (эх бичвэр ба 5 асуулт)">Хуудасны зураг харах</button></article>';
+    D.oral.forEach(function (o) { h += oralCardHtml(o); });
+    h += '<article class="q"><div class="qhead"><span class="qnum">Тусламж</span><span class="qtag">Ойлгохгүй, сонсохгүй үед хэлэх хэллэг</span></div><div class="help-list">';
+    D.oralHelp.forEach(function (x) {
+      h += '<div class="help-item"><div class="ko">' + esc(x[0]) + '</div><div class="mn">' + esc(x[1]) + '</div><div class="pr">' + esc(x[2]) + '</div></div>';
+    });
+    h += '</div></article>';
+    return h;
+  }
+
+  /* ---------------- score ---------------- */
+  var G = function () { return document.querySelector('#barW') ? true : false; };
+  var STAGE_OF = function (total) {
+    if (total <= 2) return 0;
+    if (total <= 20) return 1;
+    if (total <= 40) return 2;
+    if (total <= 60) return 3;
+    if (total <= 80) return 4;
+    return 5;
+  };
+  function calc() {
+    var mcqC = 0, mcqA = 0;
+    D.questions.forEach(function (q) {
+      var a = S.ans[q.n];
+      if (a !== undefined) { mcqA++; if (a === q.correct) mcqC++; }
+    });
+    var shC = 0, shA = 0;
+    D.short.forEach(function (s) {
+      var r = S.short[s.n] || {};
+      if (r.revealed) shA++;
+      if (r.self === true) shC++;
+    });
+    var oral = 0, oralRated = 0;
+    D.oral.forEach(function (o) {
+      var r = S.oral[o.n] || {};
+      if (typeof r.score === 'number') { oral += r.score; oralRated++; }
+    });
+    var written = (mcqC + shC) * 1.5;
+    var total = written + oral;
+    var oralLow = oralRated > 0 && oral < 3;
+    var stage = oralLow ? 0 : STAGE_OF(total);
+    return { mcqC: mcqC, mcqA: mcqA, shC: shC, shA: shA, written: written, oral: oral, oralRated: oralRated, total: total, stage: stage, oralLow: oralLow };
+  }
+  function updateScore() {
+    if (!G()) return;
+    var t = calc();
+    $('#barTotal').textContent = t.total.toFixed(1);
+    $('#barW').textContent = 'Бичгийн ' + t.written.toFixed(1) + ' / 75';
+    $('#barO').textContent = 'Аман ' + t.oral.toFixed(1) + ' / 25';
+    var bs = $('#barStage');
+    bs.textContent = t.stage + '-р шат' + (t.total >= 85 && !t.oralLow ? ' · 85+' : '');
+    if (sheetOpen) renderSheet();
+  }
+
+  /* ---------------- sheet ---------------- */
+  var sheetOpen = false, resetMode = false;
+  function renderSheet() {
+    var t = calc();
+    var cur = STAGES[t.stage];
+    var rows = STAGES.map(function (s) {
+      return '<div class="st-row' + (s.n === t.stage ? ' cur' : '') + '"><span class="st-n">' + s.n + '-р шат</span><span class="st-r">' + s.range + '</span><span>' + s.desc + '</span></div>';
+    }).join('');
+    var pillCls = 'sheet-pill' + (t.oralLow ? ' warn' : (t.total >= 85 ? ' hi' : ''));
+    var h = '<div class="sheet-bg" id="sheetBg"><div class="sheet" role="dialog" aria-modal="true" aria-label="Оноо ба шат">' +
+      '<div class="sheet-head"><h2>Оноо ба шат</h2><button type="button" class="sheet-close" data-act="close">Хаах</button></div>' +
+      '<div class="sheet-total"><b>' + t.total.toFixed(1) + '</b><span>/ 100</span><span class="' + pillCls + '">' + t.stage + '-р шат · ' + cur.short + '</span></div>' +
+      '<div class="meter"><div class="meter-top"><span>Бичгийн</span><b>' + t.written.toFixed(1) + ' / 75</b></div><div class="track"><i style="width:' + Math.min(100, t.written / 75 * 100).toFixed(1) + '%"></i></div></div>' +
+      '<div class="meter o"><div class="meter-top"><span>Аман</span><b>' + t.oral.toFixed(1) + ' / 25</b></div><div class="track"><i style="width:' + Math.min(100, t.oral / 25 * 100).toFixed(1) + '%"></i></div></div>' +
+      '<div class="sheet-detail">Сонголт ' + t.mcqC + ' / ' + D.questions.length + ' зөв · Бичих ' + t.shC + ' / ' + D.short.length + ' зөв · Аман ' + t.oralRated + ' / ' + D.oral.length + ' үнэлсэн' +
+      (t.oralRated < D.oral.length ? ' — аман оноогоо бүрэн үнэлээгүй бол шат бүрэн биш.' : '') + '</div>' +
+      '<div class="stage-table">' + rows + '</div>' +
+      (t.oralLow ? '<div class="sheet-note warn">※ Аман шалгалт 3 онооноос доогуур (' + t.oral.toFixed(1) + ') тул бичгийн оноотой хамаарахгүй 0-р шат.</div>' : '') +
+      (t.total >= 85 && !t.oralLow ? '<div class="sheet-note ok">85 онооноос дээш — оноо гарсан өдрөөс 2 жилийн дотор сургалтгүйгээр оршин суух хүсэлт гаргагчийн нэгдсэн үнэлгээнд шууд орж болно.</div>' : '') +
+      (t.oralLow ? '' : '<div class="sheet-note">※ Аман шалгалт 3 онооноос доогуур бол бичгийн оноо хичнээн өндөр байсан ч 0-р шат.</div>') +
+      (resetMode
+        ? '<div class="confirm"><button type="button" class="no" data-act="reset-no">Болих</button><button type="button" class="yes" data-act="reset-yes">Тийм, бүгдийг устгах</button></div>'
+        : '<button type="button" class="btn-reset" data-act="reset">Дахин эхлэх (бүх хариултыг устгах)</button>') +
+      '</div></div>';
+    $('#sheetRoot').innerHTML = h;
+  }
+  function openSheet() { sheetOpen = true; resetMode = false; renderSheet(); }
+  function closeSheet() { sheetOpen = false; resetMode = false; $('#sheetRoot').innerHTML = ''; }
+
+  /* ---------------- lightbox ---------------- */
+  function openLb(src, cap) {
+    $('#lightboxRoot').innerHTML =
+      '<div class="lb"><div class="lb-top"><span>Шалгалтын хуудасны зураг</span><button type="button" class="lb-close" data-act="lbclose">Хаах</button></div>' +
+      '<div class="lb-scroll"><img src="' + esc(src) + '" alt="' + esc(cap) + '"></div>' +
+      '<div class="lb-cap">' + esc(cap) + '</div></div>';
+    document.body.style.overflow = 'hidden';
+    var bar = $('.bar');
+    if (bar) bar.style.visibility = 'hidden';
+  }
+  function closeLb() {
+    $('#lightboxRoot').innerHTML = '';
+    document.body.style.overflow = '';
+    var bar = $('.bar');
+    if (bar) bar.style.visibility = '';
+  }
+
+  /* ---------------- guide ---------------- */
+  var gstep = 0;
+  function setStep(i, silent) {
+    gstep = Math.max(0, Math.min(5, i));
+    S.gstep = gstep;
+    if (!silent) save();
+    $$('.step-n').forEach(function (b) { b.classList.toggle('on', +b.dataset.step === gstep); });
+    $$('.gstep').forEach(function (p) { p.hidden = (+p.dataset.step !== gstep); });
+    $('#gPrev').disabled = gstep === 0;
+    $('#gNext').disabled = gstep === 5;
+  }
+
+  /* ---------------- tabs ---------------- */
+  function setTab(name, silent) {
+    if (['all', 'mcq', 'short', 'oral', 'guide', 'cheat'].indexOf(name) < 0) name = 'all';
+    S.tab = name;
+    if (!silent) save();
+    $$('.tab').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === name); });
+    var show = name === 'all' ? ['mcq', 'short', 'oral'] : [name];
+    $$('main > section').forEach(function (sec) { sec.hidden = show.indexOf(sec.dataset.sec) < 0; });
+    if (!silent) window.scrollTo(0, 0);
+  }
+
+  /* ---------------- cheat ---------------- */
+  function renderCheat() {
+    var g = D.cheatGrammar.map(function (x) {
+      return '<div class="cheat-item"><div class="t">' + esc(x[0]) + '</div><div class="m">' + esc(x[1]) + '</div><div class="e">' + esc(x[2]) + '</div></div>';
+    }).join('');
+    var c = D.cheatCulture.map(function (x) {
+      return '<div class="cheat-item"><div class="t">' + esc(x[0]) + '</div><div class="m">' + esc(x[1]) + '</div></div>';
+    }).join('');
+    $('#cheatList').innerHTML =
+      '<h3 class="h3" style="margin-top:14px">Гол дүрэм · ' + D.cheatGrammar.length + '</h3><div class="cheat-card">' + g + '</div>' +
+      '<h3 class="h3">Солонгос соёл · ' + D.cheatCulture.length + '</h3><div class="cheat-card">' + c + '</div>';
+  }
+
+  /* ---------------- init ---------------- */
+  function init() {
+    $('#mcqList').innerHTML = D.questions.map(qCardHtml).join('');
+    $('#shortList').innerHTML = D.short.map(shortCardHtml).join('');
+    $('#oralList').innerHTML = oralListHtml();
+    renderCheat();
+
+    D.questions.forEach(function (q) { if (S.ans[q.n] !== undefined) applyAnswer(q.n, S.ans[q.n]); });
+    D.short.forEach(function (s) {
+      var r = S.short[s.n];
+      if (!r) return;
+      var inp = $('#s' + s.n + ' .sa-input');
+      if (inp && r.text) inp.value = r.text;
+      if (r.revealed) renderShort(s.n);
+    });
+    D.oral.forEach(function (o) {
+      var r = S.oral[o.n];
+      if (r && r.open) renderOral(o.n);
+    });
+
+    $('#tabs').addEventListener('click', function (e) {
+      var b = e.target.closest('.tab');
+      if (b) setTab(b.dataset.tab);
+    });
+
+    $('#mcqList').addEventListener('click', function (e) {
+      var b = e.target.closest('.opt');
+      if (!b || b.disabled) return;
+      var card = b.closest('.q');
+      var n = +card.dataset.q;
+      if (S.ans[n] !== undefined) return;
+      var idx = +b.dataset.opt;
+      S.ans[n] = idx;
+      save();
+      applyAnswer(n, idx);
+      updateScore();
+    });
+
+    $('#shortList').addEventListener('click', function (e) {
+      var rev = e.target.closest('.sa-reveal');
+      if (rev) { revealShort(+rev.closest('.q').dataset.s); return; }
+      var chip = e.target.closest('[data-self]');
+      if (chip) {
+        var n = +chip.closest('.q').dataset.s;
+        var r = S.short[n] || (S.short[n] = {});
+        r.self = chip.dataset.self === '1';
+        save();
+        renderShort(n);
+        updateScore();
+      }
+    });
+    $('#shortList').addEventListener('input', function (e) {
+      var inp = e.target.closest('.sa-input');
+      if (!inp) return;
+      var n = +inp.closest('.q').dataset.s;
+      var r = S.short[n] || (S.short[n] = {});
+      if (!r.revealed) { r.text = inp.value; save(); }
+    });
+
+    $('#oralList').addEventListener('click', function (e) {
+      var lb = e.target.closest('[data-lb]');
+      if (lb) { openLb(lb.dataset.lb, lb.dataset.cap); return; }
+      var tg = e.target.closest('.oral-toggle');
+      if (tg) {
+        var n = +tg.closest('.q').dataset.o;
+        var r = S.oral[n] || (S.oral[n] = {});
+        r.open = !r.open;
+        save();
+        renderOral(n);
+        return;
+      }
+      var sc = e.target.closest('.schip');
+      if (sc) {
+        var n2 = +sc.closest('.q').dataset.o;
+        var r2 = S.oral[n2] || (S.oral[n2] = {});
+        r2.score = +sc.dataset.score;
+        save();
+        renderOral(n2);
+        updateScore();
+      }
+    });
+
+    /* guide */
+    $('#steps').addEventListener('click', function (e) {
+      var b = e.target.closest('.step-n');
+      if (b) setStep(+b.dataset.step);
+    });
+    $('#gPrev').addEventListener('click', function () { setStep(gstep - 1); });
+    $('#gNext').addEventListener('click', function () { setStep(gstep + 1); });
+
+    var mOpts = $('#mockOpts');
+    if (mOpts) mOpts.addEventListener('click', function (e) {
+      var b = e.target.closest('.mopt');
+      if (!b) return;
+      var was = b.classList.contains('sel');
+      $$('.mopt', mOpts).forEach(function (x) { x.classList.remove('sel'); });
+      if (!was) b.classList.add('sel');
+    });
+    var flagBtn = $('#flagBtn'), gc3 = $('#gc3'), flagged = false;
+    if (flagBtn) flagBtn.addEventListener('click', function () {
+      flagged = !flagged;
+      gc3.classList.toggle('flag', flagged);
+      flagBtn.textContent = flagged ? 'Тэмдэглэсэн ✓' : '나중에 보기';
+    });
+    var s5 = { a: $('#mock5a'), b: $('#mock5b'), c: $('#mock5c') };
+    if (s5.a) {
+      $('#submitBtn').addEventListener('click', function () { s5.a.hidden = true; s5.b.hidden = false; });
+      $('#cancelSubmit').addEventListener('click', function () { s5.b.hidden = true; s5.a.hidden = false; });
+      $('#doSubmit').addEventListener('click', function () { s5.b.hidden = true; s5.c.hidden = false; });
+      $('#againSubmit').addEventListener('click', function () { s5.c.hidden = true; s5.a.hidden = false; });
+    }
+
+    /* paper photos (guide) + lightbox */
+    $('#sec-guide').addEventListener('click', function (e) {
+      var lb = e.target.closest('[data-lb]');
+      if (lb) openLb(lb.dataset.lb, lb.dataset.cap);
+    });
+    $('#lightboxRoot').addEventListener('click', function (e) {
+      if (e.target.closest('[data-act="lbclose"]') || e.target.classList.contains('lb-scroll')) closeLb();
+    });
+
+    /* bar + sheet */
+    $('#bar').addEventListener('click', openSheet);
+    $('#sheetRoot').addEventListener('click', function (e) {
+      if (e.target.id === 'sheetBg') { closeSheet(); return; }
+      var a = e.target.closest('[data-act]');
+      if (!a) return;
+      var act = a.dataset.act;
+      if (act === 'close') closeSheet();
+      else if (act === 'reset') { resetMode = true; renderSheet(); }
+      else if (act === 'reset-no') { resetMode = false; renderSheet(); }
+      else if (act === 'reset-yes') {
+        try { sessionStorage.removeItem(KEY); } catch (err) {}
+        location.reload();
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      if ($('#lightboxRoot').innerHTML) closeLb();
+      else if (sheetOpen) closeSheet();
+    });
+
+    setStep(typeof S.gstep === 'number' ? S.gstep : 0, true);
+    setTab(S.tab || 'all', true);
+    updateScore();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
+</script>
+</body>
+</html>
